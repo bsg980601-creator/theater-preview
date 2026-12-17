@@ -1,0 +1,787 @@
+{
+ "id": "daehakro_main",
+ "name": "대학로예술극장 대극장 (Daehakro Arts Theater Main Hall)",
+ "glb": "venues/daehakro_main/daehakro_main.glb",
+ "kind": "proscenium",
+ "seats_spec": 458,
+ "seats_built": 458,
+ "fixtures_built": 36,
+ "info": "대학로예술극장 대극장 (Daehakro Arts Theater Main Hall) — 조사(spec.json) 기반 자동 생성. 좌석 458석. ⚠️ 실측 아님. ⚠️ 그리드 높이 18.94(평면도) vs 17(기술정보), 무대 깊이 21.7(계산) vs 22.8(공식 페이지) — 평면도·단면도 기준으로 채택",
+ "light_note": "조명: 보유 412대 · 모델에 36대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.3,
+ "screen": [
+  0,
+  2.19,
+  -10.85
+ ],
+ "dims": {
+  "name": "대학로예술극장 대극장 (Daehakro Arts Theater Main Hall)",
+  "stageW": 22.1,
+  "stageD": 21.7,
+  "stageH": 0.59,
+  "apronD": 1.25,
+  "proW": 12.6,
+  "proH": 7.6,
+  "houseW": 22.0,
+  "houseD": 20.0,
+  "ceilH": 12.9
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 412,
+ "fit_depth": null,
+ "grid_h": 18.94,
+ "hang_h": 13.59,
+ "assumed_keys": [],
+ "assumption_count": 14,
+ "sources": [],
+ "build_log": [
+  "피트 10.58×2.55 아래 3.18m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 458석 (spec seats_total=458)",
+  "라인셋 34개 (배튼 높이 [가정] 9.39m)",
+  "[가정] Proscenium Bridge 높이 없음 → 12.4m",
+  "[가정] Box Boom L 높이 없음 → 16.69m",
+  "[가정] Box Boom R 높이 없음 → 16.69m",
+  "[가정] SUS 1 높이 없음 → 9.39m",
+  "[가정] SUS 2 높이 없음 → 9.39m",
+  "[가정] SUS 3 높이 없음 → 9.39m",
+  "[가정] SUS 4 높이 없음 → 9.39m",
+  "[가정] Upper light (SB22) 높이 없음 → 9.39m",
+  "[가정] 사이드 브릿지 1 높이 없음 → 16.69m",
+  "[가정] 사이드 브릿지 2 높이 없음 → 16.69m",
+  "[가정] 사이드 브릿지 3 높이 없음 → 16.69m",
+  "[가정] 사이드 브릿지 4 높이 없음 → 16.69m",
+  "[가정] 사이드 브릿지 5 높이 없음 → 16.69m",
+  "[가정] 사이드 브릿지 6 높이 없음 → 16.69m",
+  "[가정] 사이드 브릿지 7 높이 없음 → 16.69m",
+  "[가정] 사이드 브릿지 8 높이 없음 → 16.69m",
+  "조명기 36대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 412"
+ ],
+ "rig": [
+  {
+   "name": "Proscenium Bridge",
+   "kind": "light",
+   "z": 0.8,
+   "y": 12.4,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1 Ceiling",
+   "kind": "light",
+   "z": 7.8,
+   "y": 11.7,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": 15,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 Ceiling",
+   "kind": "light",
+   "z": 15.0,
+   "y": 11.7,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": 14,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Balcony (2층 난간)",
+   "kind": "light",
+   "z": 13.0,
+   "y": 6.6,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": 7,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Box Boom L",
+   "kind": "boom",
+   "z": 6.0,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "Box Boom R",
+   "kind": "boom",
+   "z": 6.0,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "SUS 1",
+   "kind": "light",
+   "z": -1.4,
+   "y": 9.39,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 2",
+   "kind": "light",
+   "z": -3.395,
+   "y": 9.39,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 3",
+   "kind": "light",
+   "z": -5.975,
+   "y": 9.39,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 4",
+   "kind": "light",
+   "z": -8.545,
+   "y": 9.39,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper light (SB22)",
+   "kind": "light",
+   "z": -9.505,
+   "y": 9.39,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 브릿지 1",
+   "kind": "boom",
+   "z": -1.95,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 브릿지 2",
+   "kind": "boom",
+   "z": -1.95,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 브릿지 3",
+   "kind": "boom",
+   "z": -4.26,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 브릿지 4",
+   "kind": "boom",
+   "z": -4.26,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 브릿지 5",
+   "kind": "boom",
+   "z": -6.84,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 브릿지 6",
+   "kind": "boom",
+   "z": -6.84,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 브릿지 7",
+   "kind": "boom",
+   "z": -9.53,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 브릿지 8",
+   "kind": "boom",
+   "z": -9.53,
+   "y": 16.689,
+   "x0": -5.8,
+   "x1": 5.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "메인커튼",
+   "kind": "fly",
+   "z": -0.2,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB1",
+   "kind": "fly",
+   "z": -0.5,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB2",
+   "kind": "fly",
+   "z": -0.73,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB4",
+   "kind": "fly",
+   "z": -2.16,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB5",
+   "kind": "fly",
+   "z": -2.39,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB6",
+   "kind": "fly",
+   "z": -2.62,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB7",
+   "kind": "fly",
+   "z": -3.925,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB8",
+   "kind": "fly",
+   "z": -4.155,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB9",
+   "kind": "fly",
+   "z": -4.385,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB10",
+   "kind": "fly",
+   "z": -4.615,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB11",
+   "kind": "fly",
+   "z": -4.845,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB12",
+   "kind": "fly",
+   "z": -5.075,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB13",
+   "kind": "fly",
+   "z": -5.305,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB14",
+   "kind": "fly",
+   "z": -6.495,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB15",
+   "kind": "fly",
+   "z": -6.725,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB16",
+   "kind": "fly",
+   "z": -6.955,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB17",
+   "kind": "fly",
+   "z": -7.185,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB18",
+   "kind": "fly",
+   "z": -7.415,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB19",
+   "kind": "fly",
+   "z": -7.645,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB20",
+   "kind": "fly",
+   "z": -7.875,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB21",
+   "kind": "fly",
+   "z": -9.275,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB23",
+   "kind": "fly",
+   "z": -9.735,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB24",
+   "kind": "fly",
+   "z": -9.965,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB25",
+   "kind": "fly",
+   "z": -10.195,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "블랙 사이크",
+   "kind": "fly",
+   "z": -10.425,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "화이트 사이크",
+   "kind": "fly",
+   "z": -10.655,
+   "y": 9.39,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB26",
+   "kind": "fly",
+   "z": -11.065,
+   "y": 9.39,
+   "x0": -4.75,
+   "x1": 4.75,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  },
+  {
+   "name": "SB27",
+   "kind": "fly",
+   "z": -11.415,
+   "y": 9.39,
+   "x0": -4.75,
+   "x1": 4.75,
+   "assumed": true,
+   "count": null,
+   "load": 500
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.355,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.75,
+   "src": "(22.1−12.6)/2, 평면도상 대칭 [판독]",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.75,
+   "src": "(22.1−12.6)/2, 평면도상 대칭 [판독]",
+   "assumed": false
+  },
+  "legs": {
+   "w": 5.0,
+   "h": 8.0,
+   "pairs": 4,
+   "src": "무대기술정보 대학로대극장(251203) 국문",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ROBE Robin 600",
+   "c": 15,
+   "k": "mvw"
+  },
+  {
+   "t": "ROBE Robin 1200",
+   "c": 4,
+   "k": "mvw"
+  },
+  {
+   "t": "ROBE Tetra2",
+   "c": 13,
+   "k": "mvbar"
+  },
+  {
+   "t": "SGM Q7",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "ADB C201 2kW PC",
+   "c": 18,
+   "k": ""
+  },
+  {
+   "t": "ADB F201 Fresnel",
+   "c": 30,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB DVW205",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ADB DS205",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64",
+   "c": 77,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 64,
+   "k": "par"
+  },
+  {
+   "t": "ETC S4 26°",
+   "c": 15,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 36°",
+   "c": 38,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 50°",
+   "c": 35,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 zoom 15–30",
+   "c": 27,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 zoom 25–50",
+   "c": 40,
+   "k": "ers"
+  },
+  {
+   "t": "QCU-2",
+   "c": 20,
+   "k": "cyc"
+  },
+  {
+   "t": "Ushio 2kW 팔로우",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

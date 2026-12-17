@@ -1,0 +1,580 @@
+{
+ "id": "namsan_gugakdang",
+ "name": "서울남산국악당 크라운해태홀 (Seoul Namsan Gugakdang Crown-Haitai Hall)",
+ "glb": "venues/namsan_gugakdang/namsan_gugakdang.glb",
+ "kind": "proscenium",
+ "seats_spec": 306,
+ "seats_built": 302,
+ "fixtures_built": 0,
+ "info": "서울남산국악당 크라운해태홀 (Seoul Namsan Gugakdang Crown-Haitai Hall) — 조사(spec.json) 기반 자동 생성. 좌석 302석. ⚠️ 실측 아님. ⚠️ 도면(Ver 2301)과 기술정보(2025.07) 판차이: 장치봉 위치는 표 값 사용, #9·#10이 표에서 둘 다 5,400. 무대 측벽·뒷벽·객석 천장고·열 단 높이는 1:100 도면 판독(±0.2~0.5m). 마감 색은 가정",
+ "light_note": "조명: 보유 179대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.36,
+ "screen": [
+  0,
+  1.96,
+  -5.075
+ ],
+ "dims": {
+  "name": "서울남산국악당 크라운해태홀 (Seoul Namsan Gugakdang Crown-Haitai Hall)",
+  "stageW": 23.55,
+  "stageD": 10.15,
+  "stageH": 0.36,
+  "apronD": 0.0,
+  "proW": 11.7,
+  "proH": 5.05,
+  "houseW": 20.86,
+  "houseD": 21.09,
+  "ceilH": 8.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 179,
+ "fit_depth": null,
+ "grid_h": 6.6,
+ "hang_h": 6.46,
+ "assumed_keys": [],
+ "assumption_count": 8,
+ "sources": [],
+ "build_log": [
+  "좌석 생성 302석 (spec seats_total=306)",
+  "라인셋 26개 (배튼 높이 [가정] 6.61m)",
+  "[가정] 천장 조명 Ceiling Light Batten #01 높이 없음 → 8.0m",
+  "[가정] 상부 조명 APRON #4 높이 없음 → 6.61m",
+  "[가정] 상부 조명 APRON #3 높이 없음 → 6.61m",
+  "[가정] 상부 조명 APRON #2 높이 없음 → 6.61m",
+  "[가정] 상부 조명 APRON #1 높이 없음 → 6.61m",
+  "[가정] 조명 SUS #1 높이 없음 → 6.61m",
+  "[가정] 조명 SUS #2 높이 없음 → 6.61m",
+  "[가정] 조명 SUS #3 높이 없음 → 6.61m",
+  "[가정] C.Y.C Light 높이 없음 → 6.61m",
+  "[가정] Light Storage Bridge 높이 없음 → 6.61m",
+  "[가정] Tower Light S.R #1 (T/L#1) 높이 없음 → 5.97m",
+  "[가정] Tower Light S.R #2 (T/L#3) 높이 없음 → 5.97m",
+  "[가정] Tower Light S.L #1 (T/L#2) 높이 없음 → 5.97m",
+  "[가정] Tower Light S.L #2 (T/L#4) 높이 없음 → 5.97m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 179"
+ ],
+ "rig": [
+  {
+   "name": "천장 조명 Ceiling Light Batten #01",
+   "kind": "light",
+   "z": 9.5,
+   "y": 8.0,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.6
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "상부 조명 APRON #4",
+   "kind": "light",
+   "z": 6.7,
+   "y": 6.61,
+   "x0": -3.2,
+   "x1": 3.2,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.15
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "상부 조명 APRON #3",
+   "kind": "light",
+   "z": 4.9,
+   "y": 6.61,
+   "x0": -5.4,
+   "x1": 5.4,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.15
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "상부 조명 APRON #2",
+   "kind": "light",
+   "z": 3.1,
+   "y": 6.61,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.15
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "상부 조명 APRON #1",
+   "kind": "light",
+   "z": 1.1,
+   "y": 6.61,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.0
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "조명 SUS #1",
+   "kind": "light",
+   "z": -1.25,
+   "y": 6.61,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.2
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "조명 SUS #2",
+   "kind": "light",
+   "z": -3.05,
+   "y": 6.61,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.2
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "조명 SUS #3",
+   "kind": "light",
+   "z": -4.65,
+   "y": 6.61,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.2
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "C.Y.C Light",
+   "kind": "light",
+   "z": -5.05,
+   "y": 6.61,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.2
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "Light Storage Bridge",
+   "kind": "light",
+   "z": -8.25,
+   "y": 6.61,
+   "x0": -8.065,
+   "x1": 8.065,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.1,
+    6.6
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "Tower Light S.R #1 (T/L#1)",
+   "kind": "boom",
+   "z": -1.56,
+   "y": 5.97,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Tower Light S.R #2 (T/L#3)",
+   "kind": "boom",
+   "z": -3.04,
+   "y": 5.97,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Tower Light S.L #1 (T/L#2)",
+   "kind": "boom",
+   "z": -1.57,
+   "y": 5.97,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Tower Light S.L #2 (T/L#4)",
+   "kind": "boom",
+   "z": -3.04,
+   "y": 5.97,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "머리막 배튼 H/C (머리막 외 사용불가)",
+   "kind": "fly",
+   "z": 0.2,
+   "y": 6.61,
+   "x0": -5.65,
+   "x1": 5.65,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "끌막 Draw Curtain #1",
+   "kind": "fly",
+   "z": -0.5,
+   "y": 6.61,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #1",
+   "kind": "fly",
+   "z": -0.85,
+   "y": 6.61,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #3",
+   "kind": "fly",
+   "z": -2.0,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #4",
+   "kind": "fly",
+   "z": -2.35,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #5",
+   "kind": "fly",
+   "z": -2.65,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #6",
+   "kind": "fly",
+   "z": -3.45,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #7",
+   "kind": "fly",
+   "z": -3.85,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #8",
+   "kind": "fly",
+   "z": -4.25,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #9",
+   "kind": "fly",
+   "z": -5.4,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #10",
+   "kind": "fly",
+   "z": -5.4,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #11",
+   "kind": "fly",
+   "z": -6.1,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #12",
+   "kind": "fly",
+   "z": -6.3,
+   "y": 6.61,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  },
+  {
+   "name": "장치봉 Set Batten #13 (행잉 불가, +2m 이상 확보 시 리어/영상 배튼만)",
+   "kind": "fly",
+   "z": -7.55,
+   "y": 6.61,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "load": 100
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.15,
+  "wall_z": 0.0,
+  "note": "좌우 비대칭: 상수 쪽은 화물엘리베이터·계단",
+  "L": {
+   "w": 6.85,
+   "src": "[판독] 하수(−x) 측벽 x≈−12.70 − 프로시니엄 끝 −5.85",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.0,
+   "src": "[판독] 상수(+x, 화물엘리베이터·계단 쪽) 측벽 x≈+10.85 − 5.85. 좌우 비대칭",
+   "assumed": false
+  },
+  "legs": {
+   "w": 3.0,
+   "h": 5.5,
+   "pairs": 5,
+   "src": "보유 막 «다리막 3×5.5 ×10(5조)» (p5)",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "백색 배경막 14×5.5 / 검정 전장막 벨벳 14×5.5 / 머리막 1.7×1.1 ×5 / 다리막 3×5.5 ×10(5조) / 끌막 11×5.5 ×2 / 검정 망사 13.6×5.5 / 백색 망사 12.9×5.5 / 화문석 8.4×3.3 / 병풍(한양전도 8폭·십장생 10폭·종묘제례악 6폭) (p5)"
+ },
+ "lights": [
+  {
+   "t": "Philips Vari-Lite VLZ Profile 620W LED 8-50°",
+   "c": 4,
+   "k": "mvp"
+  },
+  {
+   "t": "Robe FORTE Profile 1000W 5-55°",
+   "c": 4,
+   "k": "mvp"
+  },
+  {
+   "t": "ROXX ICON F6 LED Fresnel 400W",
+   "c": 15,
+   "k": "fresnel"
+  },
+  {
+   "t": "Martin MAC Aura XB 400W",
+   "c": 8,
+   "k": "mvw"
+  },
+  {
+   "t": "Philips Showline SL BAR 660 750W",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Fresnel 1kW (국산)",
+   "c": 28,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four 750W 26°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 36°",
+   "c": 33,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four Zoom 750W 25-50°",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 1kW CP62",
+   "c": 48,
+   "k": "par"
+  },
+  {
+   "t": "San-Ei Xenon Follow Spot 1kW",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Antari F-4 FAZER",
+   "c": 1,
+   "k": "haze"
+  },
+  {
+   "t": "Martin Magnum 2500 Hz",
+   "c": 1,
+   "k": ""
+  }
+ ]
+}

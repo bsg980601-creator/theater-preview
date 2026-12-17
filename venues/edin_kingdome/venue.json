@@ -1,0 +1,315 @@
+{
+ "id": "edin_kingdome",
+ "name": "플레전스 킹 돔 (Pleasance KingDome, Edinburgh)",
+ "glb": "venues/edin_kingdome/edin_kingdome.glb",
+ "kind": "blackbox",
+ "seats_spec": 174,
+ "seats_built": 174,
+ "fixtures_built": 20,
+ "info": "플레전스 킹 돔 (Pleasance KingDome, Edinburgh) — 조사(spec.json) 기반 자동 생성. 좌석 174석. ⚠️ 실측 아님. ⚠️ 프린지 8월 배치 기준이며 극장 쪽이 해마다 치수를 바꿀 수 있다. 트러스와 천장은 활 모양이라 가운데 4.3~4.4m, 좌우 끝 2.8~3.2m 인데 모델은 곧은 봉과 평평한 천장으로 단순화했다",
+ "light_note": "조명: 보유 32대 · 모델에 20대 작도 · 기본 조명은 초점 고정, 추가는 유료 대여",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 3.8,
+ "screen": [
+  0,
+  1.6,
+  -4.3
+ ],
+ "dims": {
+  "name": "플레전스 킹 돔 (Pleasance KingDome, Edinburgh)",
+  "stageW": 7.0,
+  "stageD": 8.6,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 7.0,
+  "proH": 2.8,
+  "houseW": 11.29,
+  "houseD": 13.06,
+  "ceilH": 4.91
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#2b2b31",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#333339",
+   "seat": true
+  },
+  "추가_조정석_받침": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 32,
+ "fit_depth": 6.21,
+ "grid_h": 4.4,
+ "hang_h": 4.4,
+ "assumed_keys": [],
+ "assumption_count": 16,
+ "sources": [
+  "https://www.pleasance.co.uk/edinburgh-spaces",
+  "https://drive.google.com/drive/folders/12l6jrqgnEck7kQXv-jBncmHzZ_7w-Gq1"
+ ],
+ "build_log": [
+  "좌석 생성 174석 (spec seats_total=174)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명기 20대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 32"
+ ],
+ "rig": [
+  {
+   "name": "무대 뒤 트러스 US (뒷빛)",
+   "kind": "light",
+   "z": -5.886,
+   "y": 4.1,
+   "x0": -2.18,
+   "x1": 2.18,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 가운데 트러스 (뒷빛)",
+   "kind": "light",
+   "z": -2.71,
+   "y": 4.1,
+   "x0": -2.18,
+   "x1": 2.18,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 앞쪽 봉 (무대 안쪽 앞빛 4·5·6)",
+   "kind": "light",
+   "z": -1.191,
+   "y": 4.1,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대 트러스 (빈 자리)",
+   "kind": "light",
+   "z": 1.355,
+   "y": 4.1,
+   "x0": -3.3,
+   "x1": 3.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 위 무빙 자리 (101·102)",
+   "kind": "light",
+   "z": 2.359,
+   "y": 4.1,
+   "x0": -2.9,
+   "x1": 2.9,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 트러스 1 (앞빛 1·2·3)",
+   "kind": "light",
+   "z": 3.247,
+   "y": 4.1,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 트러스 2 (객석등)",
+   "kind": "light",
+   "z": 7.428,
+   "y": 4.1,
+   "x0": -3.3,
+   "x1": 3.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 옆 트러스 안쪽 (옆빛)",
+   "kind": "light",
+   "z": -5.092,
+   "y": 3.2,
+   "x0": -3.45,
+   "x1": -3.05,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 옆 트러스 안쪽 (옆빛)",
+   "kind": "light",
+   "z": -5.092,
+   "y": 3.2,
+   "x0": 3.05,
+   "x1": 3.45,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 옆 트러스 가운데 (옆빛)",
+   "kind": "light",
+   "z": -3.177,
+   "y": 3.2,
+   "x0": -3.45,
+   "x1": -3.05,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 옆 트러스 가운데 (옆빛)",
+   "kind": "light",
+   "z": -3.177,
+   "y": 3.2,
+   "x0": 3.05,
+   "x1": 3.45,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 옆 트러스 앞쪽 (옆빛)",
+   "kind": "light",
+   "z": -1.191,
+   "y": 3.2,
+   "x0": -3.45,
+   "x1": -3.05,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 옆 트러스 앞쪽 (옆빛)",
+   "kind": "light",
+   "z": -1.191,
+   "y": 3.2,
+   "x0": 3.05,
+   "x1": 3.45,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.21,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 2.18,
+   "src": "[판독] 하수 벽 5.68 − 무대 폭 절반 3.5. 공식은 «Wing space is limited»",
+   "assumed": false
+  },
+  "R": {
+   "w": 2.11,
+   "src": "[판독] 상수 벽 5.61 − 3.5. 공식은 «Wing space is limited»",
+   "assumed": false
+  },
+  "legs": {
+   "w": 1.68,
+   "h": 2.8,
+   "pairs": 3,
+   "src": "[판독] refs/Ed26_King_Dome_Website_Drawing_A1.pdf (26/KD/001, 1:50 @A1, 2026-05-14) 비스듬한 가벽 길이 1.68m, 도면엔 상수 3·하수 2(+앞 가벽). 높이 2.8 [가정]",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "옆 가벽 한쪽 3폭·뒤막이 기본 제공 («3 wings on each side. A full complement of legs and US tabs», refs/Pleasance_KingDome_Tech_Spec.pdf p1)"
+ },
+ "lights": [
+  {
+   "t": "ETC ColorSource PAR",
+   "c": 12,
+   "k": "par"
+  },
+  {
+   "t": "Chauvet Ovation F-415 FC Fresnel (LED)",
+   "c": 6,
+   "k": "fresnel"
+  },
+  {
+   "t": "High End Systems SolaFrame 750 무빙 프로파일",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "PAR-16 Birdie (무대 뒤 안내등)",
+   "c": 8,
+   "k": "par"
+  },
+  {
+   "t": "Elation Paladin Brick (객석등)",
+   "c": 4,
+   "k": ""
+  }
+ ]
+}

@@ -1,0 +1,825 @@
+{
+ "id": "ntok_daloreum",
+ "name": "국립극장 달오름극장 (NTOK Daloreum Theater)",
+ "glb": "venues/ntok_daloreum/ntok_daloreum.glb",
+ "kind": "proscenium",
+ "seats_spec": 510,
+ "seats_built": 512,
+ "fixtures_built": 66,
+ "info": "국립극장 달오름극장 (NTOK Daloreum Theater) — 조사(spec.json) 기반 자동 생성. 좌석 512석. ⚠️ 실측 아님. ⚠️ 객석 폭·천장 높이는 못 쟀다(빈칸). 앞무대 4.46은 리프트 구역 포함이라 실제 무대 높이와 다를 수 있다",
+ "light_note": "조명: 보유 321대 · 모델에 66대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.4,
+ "screen": [
+  0,
+  2.255,
+  -6.43
+ ],
+ "dims": {
+  "name": "국립극장 달오름극장 (NTOK Daloreum Theater)",
+  "stageW": 28.0,
+  "stageD": 12.86,
+  "stageH": 0.66,
+  "apronD": 4.46,
+  "proW": 11.91,
+  "proH": 6.7,
+  "houseW": 19.6,
+  "houseD": 22.0,
+  "ceilH": 10.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 321,
+ "fit_depth": null,
+ "grid_h": 14.5,
+ "hang_h": 15.15,
+ "assumed_keys": [
+  "ceilH",
+  "hang"
+ ],
+ "assumption_count": 26,
+ "sources": [],
+ "build_log": [
+  "[가정] 객석 천장 높이 없음 → 10.0",
+  "좌석 생성 512석 (spec seats_total=510)",
+  "라인셋 42개 (배튼 높이 [가정] 8.55m)",
+  "[가정] No.41 앞무대 조명배튼 높이 없음 → 8.55m",
+  "[가정] CEILING.2 (2CL) 높이 없음 → 6.0m",
+  "[가정] 조명배튼 LB01 (No.05) 높이 없음 → 8.55m",
+  "[가정] 조명배튼 LB02 (No.12) 높이 없음 → 8.55m",
+  "[가정] 조명배튼 LB03 (No.17) 높이 없음 → 8.55m",
+  "[가정] 조명배튼 LB04 (No.24) 높이 없음 → 8.55m",
+  "[가정] 조명배튼 LB05 (No.30) 높이 없음 → 8.55m",
+  "[가정] 사이드 타워 1 높이 없음 → 12.98m",
+  "[가정] 사이드 타워 2 높이 없음 → 12.98m",
+  "[가정] 사이드 타워 3 높이 없음 → 12.98m",
+  "[가정] 사이드 타워 4 높이 없음 → 12.98m",
+  "[가정] 사이드 타워 5 높이 없음 → 12.98m",
+  "[가정] 사이드 타워 6 높이 없음 → 12.98m",
+  "[가정] 사이드 타워 7 높이 없음 → 12.98m",
+  "[가정] 사이드 타워 8 높이 없음 → 12.98m",
+  "조명기 66대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 321"
+ ],
+ "rig": [
+  {
+   "name": "No.41 앞무대 조명배튼",
+   "kind": "light",
+   "z": 2.63,
+   "y": 8.56,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CEILING.1",
+   "kind": "light",
+   "z": 6.6,
+   "y": 11.6,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CEILING.2 (2CL)",
+   "kind": "light",
+   "z": 10.85,
+   "y": 6.0,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 28,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "CEILING.3 (3CL, 투광실)",
+   "kind": "light",
+   "z": 15.3,
+   "y": 10.5,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 18,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "2층 발코니",
+   "kind": "light",
+   "z": 15.3,
+   "y": 5.9,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명배튼 LB01 (No.05)",
+   "kind": "light",
+   "z": -1.09,
+   "y": 8.56,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명배튼 LB02 (No.12)",
+   "kind": "light",
+   "z": -2.808,
+   "y": 8.56,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명배튼 LB03 (No.17)",
+   "kind": "light",
+   "z": -4.589,
+   "y": 8.56,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명배튼 LB04 (No.24)",
+   "kind": "light",
+   "z": -6.325,
+   "y": 8.56,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명배튼 LB05 (No.30)",
+   "kind": "light",
+   "z": -8.328,
+   "y": 8.56,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 타워 1",
+   "kind": "boom",
+   "z": -1.5,
+   "y": 12.985,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "사이드 타워 2",
+   "kind": "boom",
+   "z": -1.5,
+   "y": 12.985,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "사이드 타워 3",
+   "kind": "boom",
+   "z": -4.0,
+   "y": 12.985,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "사이드 타워 4",
+   "kind": "boom",
+   "z": -4.0,
+   "y": 12.985,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "사이드 타워 5",
+   "kind": "boom",
+   "z": -6.5,
+   "y": 12.985,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "사이드 타워 6",
+   "kind": "boom",
+   "z": -6.5,
+   "y": 12.985,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "사이드 타워 7",
+   "kind": "boom",
+   "z": -9.0,
+   "y": 12.985,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "사이드 타워 8",
+   "kind": "boom",
+   "z": -9.0,
+   "y": 12.985,
+   "x0": -5.455,
+   "x1": 5.455,
+   "assumed": true,
+   "count": 2,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "No.01",
+   "kind": "fly",
+   "z": -0.106,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.02",
+   "kind": "fly",
+   "z": -0.328,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.03 머리막(Border)",
+   "kind": "fly",
+   "z": -0.586,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.04 다리막(Leg)",
+   "kind": "fly",
+   "z": -0.843,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.06",
+   "kind": "fly",
+   "z": -1.34,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.07",
+   "kind": "fly",
+   "z": -1.594,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.08",
+   "kind": "fly",
+   "z": -1.841,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.09",
+   "kind": "fly",
+   "z": -2.074,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.10 머리막(Border)",
+   "kind": "fly",
+   "z": -2.321,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.11 다리막(Leg)",
+   "kind": "fly",
+   "z": -2.571,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.13",
+   "kind": "fly",
+   "z": -3.598,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.14",
+   "kind": "fly",
+   "z": -3.848,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.15 머리막(Border)",
+   "kind": "fly",
+   "z": -4.099,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.16 다리막(Leg)",
+   "kind": "fly",
+   "z": -4.332,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.18",
+   "kind": "fly",
+   "z": -4.854,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.19",
+   "kind": "fly",
+   "z": -5.083,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.20",
+   "kind": "fly",
+   "z": -5.337,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.21",
+   "kind": "fly",
+   "z": -5.587,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.22 머리막(Border)",
+   "kind": "fly",
+   "z": -5.838,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.23 다리막(Leg)",
+   "kind": "fly",
+   "z": -6.095,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.25",
+   "kind": "fly",
+   "z": -7.09,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.26",
+   "kind": "fly",
+   "z": -7.34,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.27",
+   "kind": "fly",
+   "z": -7.591,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.28 머리막(Border)",
+   "kind": "fly",
+   "z": -7.834,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.29 다리막(Leg)",
+   "kind": "fly",
+   "z": -8.088,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.31",
+   "kind": "fly",
+   "z": -8.578,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.32",
+   "kind": "fly",
+   "z": -8.822,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.33",
+   "kind": "fly",
+   "z": -9.097,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.34",
+   "kind": "fly",
+   "z": -9.344,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.35 머리막(Border)",
+   "kind": "fly",
+   "z": -9.594,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.36 다리막(Leg)",
+   "kind": "fly",
+   "z": -9.834,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.37",
+   "kind": "fly",
+   "z": -10.727,
+   "y": 8.56,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "No.38",
+   "kind": "fly",
+   "z": -11.266,
+   "y": 8.56,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  },
+  {
+   "name": "화이트 사이크 W/C",
+   "kind": "fly",
+   "z": -11.781,
+   "y": 8.56,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": "450 (No.2 700)"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.86,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 8.0,
+   "src": "(28−11.91)/2 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 8.0,
+   "src": "(28−11.91)/2 [계산]",
+   "assumed": false
+  },
+  "legs": {
+   "w": 5.0,
+   "h": 8.0,
+   "pairs": 6,
+   "src": "무대시설현황(dal_machine.hwp)",
+   "assumed": false
+  },
+  "leg_rigs": [
+   "No.04 다리막(Leg)",
+   "No.11 다리막(Leg)",
+   "No.16 다리막(Leg)",
+   "No.23 다리막(Leg)",
+   "No.29 다리막(Leg)",
+   "No.36 다리막(Leg)"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel 1.5kW",
+   "c": 60,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC S4 26°/36°",
+   "c": 30,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 zoom 25–50",
+   "c": 30,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 zoom 15–30 (2CL)",
+   "c": 28,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 zoom (3CL)",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 zoom (발코니)",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 36° (사이드 타워)",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "OZ LED 팔로우",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "PAR64",
+   "c": 50,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 24,
+   "k": "par"
+  },
+  {
+   "t": "Chroma-Q Studio Force II",
+   "c": 22,
+   "k": "cyc"
+  },
+  {
+   "t": "Alpha 1500 Profile (공용·유료)",
+   "c": 39,
+   "k": "mvp"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "gugak_pungnyu",
+ "name": "국립국악원 풍류사랑방 (National Gugak Center Pungnyu Sarangbang)",
+ "glb": "venues/gugak_pungnyu/gugak_pungnyu.glb",
+ "kind": "hanok",
+ "seats_spec": 130,
+ "seats_built": 130,
+ "fixtures_built": 40,
+ "info": "국립국악원 풍류사랑방 (National Gugak Center Pungnyu Sarangbang) — 조사(spec.json) 기반 자동 생성. 좌석 130석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 40대 · 모델에 40대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.36,
+ "screen": [
+  0,
+  2.015,
+  -5.13
+ ],
+ "dims": {
+  "name": "국립국악원 풍류사랑방 (National Gugak Center Pungnyu Sarangbang)",
+  "stageW": 9.9,
+  "stageD": 10.26,
+  "stageH": 0.41,
+  "apronD": 0.0,
+  "proW": 9.9,
+  "proH": 5.9,
+  "houseW": 16.4,
+  "houseD": 11.07,
+  "ceilH": 9.74
+ },
+ "textures": {
+  "무대마루": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "마루": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "흙벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#b98a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#b98a5a",
+   "seat": false
+  },
+  "목재": {
+   "set": "wood_dark",
+   "tile": 1.0,
+   "tint": "#8a4a2a",
+   "seat": false
+  },
+  "개판": {
+   "set": "wood_dark",
+   "tile": 1.0,
+   "tint": "#c8854f",
+   "seat": false
+  },
+  "천장재": {
+   "set": "wood_dark",
+   "tile": 1.0,
+   "tint": "#c8854f",
+   "seat": false
+  },
+  "한지창호": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#f3ead6",
+   "seat": false
+  },
+  "추가_병풍_중앙": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#efe2c6",
+   "seat": false
+  },
+  "추가_병풍_하수": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#efe2c6",
+   "seat": false
+  },
+  "추가_병풍_바깥_하수": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#efe2c6",
+   "seat": false
+  },
+  "추가_병풍_상수": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#efe2c6",
+   "seat": false
+  },
+  "추가_병풍_바깥_상수": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#efe2c6",
+   "seat": false
+  },
+  "추가_바닥_옆마루_하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_바닥_옆마루_상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "추가_천장_반사판_1": {
+   "set": "paper_hanji",
+   "tile": 0.5,
+   "tint": "#e6c48a",
+   "seat": false
+  },
+  "추가_천장_반사판_2": {
+   "set": "paper_hanji",
+   "tile": 0.5,
+   "tint": "#e6c48a",
+   "seat": false
+  },
+  "추가_천장_반사판_3": {
+   "set": "paper_hanji",
+   "tile": 0.5,
+   "tint": "#e6c48a",
+   "seat": false
+  },
+  "추가_천장_반사판_4": {
+   "set": "paper_hanji",
+   "tile": 0.5,
+   "tint": "#e6c48a",
+   "seat": false
+  },
+  "추가_천장_반사판_5": {
+   "set": "paper_hanji",
+   "tile": 0.5,
+   "tint": "#e6c48a",
+   "seat": false
+  },
+  "추가_천장_반사판_6": {
+   "set": "paper_hanji",
+   "tile": 0.5,
+   "tint": "#e6c48a",
+   "seat": false
+  },
+  "추가_천장_반사판_7": {
+   "set": "paper_hanji",
+   "tile": 0.5,
+   "tint": "#e6c48a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff3c4f",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#3a4fab",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 40,
+ "fit_depth": null,
+ "grid_h": 6.0,
+ "hang_h": 6.51,
+ "assumed_keys": [
+  "gridH",
+  "hang",
+  "proH"
+ ],
+ "assumption_count": 13,
+ "sources": [],
+ "build_log": [
+  "[가정] 그리드 높이 없음 → 6.0",
+  "좌석 생성 130석 (spec seats_total=130)",
+  "라인셋 0개 (배튼 높이 [가정] 8.62m)",
+  "[가정] 07 NO4 FLY SET BATTEN 높이 없음 → 5.51m",
+  "조명기 40대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 40"
+ ],
+ "rig": [
+  {
+   "name": "07 NO4 FLY SET BATTEN",
+   "kind": "light",
+   "z": -11.3,
+   "y": 5.51,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "06 NO3 FLY SET BATTEN",
+   "kind": "light",
+   "z": -9.81,
+   "y": 6.7,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "05 NO3 SUSPENSION LIGHT TRUSS",
+   "kind": "light",
+   "z": -9.13,
+   "y": 6.5,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": 6,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "04 NO2 FLY SET BATTEN (SCREEN)",
+   "kind": "light",
+   "z": -8.01,
+   "y": 6.7,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "03 NO2 SUSPENSION LIGHT TRUSS",
+   "kind": "light",
+   "z": -6.76,
+   "y": 6.5,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": 6,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "02 NO1 FLY SET BATTEN",
+   "kind": "light",
+   "z": -4.61,
+   "y": 6.7,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "01 NO1 SUSPENSION LIGHT TRUSS",
+   "kind": "light",
+   "z": -3.18,
+   "y": 6.5,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": 6,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "08 PLACARD BATTEN",
+   "kind": "light",
+   "z": -1.81,
+   "y": 7.7,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "09 APRON LIGHT BATTEN",
+   "kind": "light",
+   "z": -0.11,
+   "y": 8.5,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": 8,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "10 NO1 CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 2.39,
+   "y": 8.2,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": 14,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "11 NO2 CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 4.29,
+   "y": 8.2,
+   "x0": -4.67,
+   "x1": 4.67,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": -6.4,
+  "z1": -10.3,
+  "wall_z": -6.4,
+  "note": "돌출형 무대 — 양옆 사선 벽(병풍) 안쪽이 대기 공간, 입구는 사선 벽에 있음",
+  "L": {
+   "w": 3.15,
+   "src": "spec stage.wings: 무대 양옆 x ±4.95~±8.1, z −6.4~−10.3 사선 벽 측면 공간",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.15,
+   "src": "같음",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel 1kW (SPOT LIGHT)",
+   "c": 24,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four ERS 750W",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "High End SolaWash 37 (37×15W LED)",
+   "c": 4,
+   "k": "mvw"
+  }
+ ]
+}

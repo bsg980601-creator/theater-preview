@@ -1,0 +1,343 @@
+{
+ "id": "doosan_space111",
+ "name": "두산아트센터 Space111 (Doosan Art Center Space111)",
+ "glb": "venues/doosan_space111/doosan_space111.glb",
+ "kind": "blackbox",
+ "seats_spec": 100,
+ "seats_built": 100,
+ "fixtures_built": 0,
+ "info": "두산아트센터 Space111 (Doosan Art Center Space111) — 조사(spec.json) 기반 자동 생성. 좌석 100석. ⚠️ 실측 아님. ⚠️ 객석 수는 두산 공식 사이트가 아닌 관광공사 데이터(100)와 도면 칸 세기로 맞춤. 객석 단 높이 일부 가정. 그리드 높이 구역별 3.88~4.3",
+ "light_note": "조명: 보유 325대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 3.7,
+ "screen": [
+  0,
+  1.6,
+  -4.46
+ ],
+ "dims": {
+  "name": "두산아트센터 Space111 (Doosan Art Center Space111)",
+  "stageW": 23.48,
+  "stageD": 8.92,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 23.48,
+  "proH": 4.79,
+  "houseW": 10.0,
+  "houseD": 8.33,
+  "ceilH": 4.79
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 325,
+ "fit_depth": null,
+ "grid_h": 4.3,
+ "hang_h": 4.3,
+ "assumed_keys": [],
+ "assumption_count": 14,
+ "sources": [],
+ "build_log": [
+  "좌석 생성 100석 (spec seats_total=100)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 325"
+ ],
+ "rig": [
+  {
+   "name": "그리드 1줄 (무대 쪽, H4300)",
+   "kind": "light",
+   "z": -8.42,
+   "y": 4.3,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 2줄 (무대 쪽, H4300)",
+   "kind": "light",
+   "z": -7.42,
+   "y": 4.3,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 3줄 (무대 쪽, H4300)",
+   "kind": "light",
+   "z": -6.42,
+   "y": 4.3,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 4줄 (무대 쪽, H4300)",
+   "kind": "light",
+   "z": -5.42,
+   "y": 4.3,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 5줄 (무대 쪽, H4300)",
+   "kind": "light",
+   "z": -4.42,
+   "y": 4.3,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 6줄 (무대 쪽, H4300)",
+   "kind": "light",
+   "z": -3.42,
+   "y": 4.3,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 7줄 (무대 쪽, H4300)",
+   "kind": "light",
+   "z": -2.42,
+   "y": 4.3,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 객석 쪽 1줄 (H4000)",
+   "kind": "light",
+   "z": 0.08,
+   "y": 4.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 객석 쪽 2줄 (H4000)",
+   "kind": "light",
+   "z": 2.08,
+   "y": 4.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 객석 쪽 3줄 (H4000)",
+   "kind": "light",
+   "z": 4.08,
+   "y": 4.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 객석 쪽 4줄 (H4000)",
+   "kind": "light",
+   "z": 6.08,
+   "y": 4.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -8.92,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "덧마루 1200×2400 등 다수, 삼각 덧마루, A사다리, JLG 30AM 싱글마스트 리프트 ~9m 2대 (STAGE EQUIPMENT.pdf)",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Martin ERA 150 WASH 340W",
+   "c": 22,
+   "k": "mvw"
+  },
+  {
+   "t": "Robe Tetra 1 무빙바 360W",
+   "c": 22,
+   "k": "mvbar"
+  },
+  {
+   "t": "ETC Source Four Zoom 25-50°",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 19°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 26°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 36°",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 50°",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 70°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 90°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "EDLT 70°",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "EDLT 90°",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Marumo FQH-650W S1 Fresnel",
+   "c": 36,
+   "k": "fresnel"
+  },
+  {
+   "t": "Marumo FQH-1000W S1 Fresnel",
+   "c": 18,
+   "k": "fresnel"
+  },
+  {
+   "t": "Marumo MSM-805 1kW",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Kupo Par64 1kW",
+   "c": 60,
+   "k": "par"
+  },
+  {
+   "t": "Par46 250W (8EA/set)",
+   "c": 10,
+   "k": "par"
+  },
+  {
+   "t": "Lui 1kW",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Hui 500W",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Altman Zip Strip ZS-3",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Martin Atomic 3000 DMX",
+   "c": 1,
+   "k": ""
+  }
+ ]
+}

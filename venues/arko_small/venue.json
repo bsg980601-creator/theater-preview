@@ -1,0 +1,319 @@
+{
+ "id": "arko_small",
+ "name": "아르코예술극장 소극장 (ARKO Arts Theater Small Hall)",
+ "glb": "venues/arko_small/arko_small.glb",
+ "kind": "blackbox",
+ "seats_spec": 110,
+ "seats_built": 110,
+ "fixtures_built": 20,
+ "info": "아르코예술극장 소극장 (ARKO Arts Theater Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 110석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 252대 · 모델에 20대 작도 · 좌표 없는 걸이 3곳 생략",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.3,
+ "screen": [
+  0,
+  1.6,
+  -5.016
+ ],
+ "dims": {
+  "name": "아르코예술극장 소극장 (ARKO Arts Theater Small Hall)",
+  "stageW": 11.63,
+  "stageD": 10.03,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 11.63,
+  "proH": 4.9,
+  "houseW": 9.68,
+  "houseD": 5.25,
+  "ceilH": 4.9
+ },
+ "textures": {
+  "무대마루": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#9a7a62",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#9a7a62",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#b8bcc6",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#b8bcc6",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4853",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4853",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 252,
+ "fit_depth": null,
+ "grid_h": 4.9,
+ "hang_h": 4.9,
+ "assumed_keys": [],
+ "assumption_count": 23,
+ "sources": [],
+ "build_log": [
+  "좌석 생성 110석 (spec seats_total=110)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명 위치 좌표 없음, 건너뜀: 하수 벽 덕트 (회로 198~214)",
+  "조명 위치 좌표 없음, 건너뜀: 상수 벽 덕트 (회로 181~197)",
+  "조명 위치 좌표 없음, 건너뜀: 바닥 월포켓 (회로 215~234, DIR.1~4)",
+  "조명기 20대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 252"
+ ],
+ "rig": [
+  {
+   "name": "라이트덕트 1 (회로 1~26)",
+   "kind": "light",
+   "z": -9.04,
+   "y": 4.9,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "라이트덕트 2 (회로 27~50)",
+   "kind": "light",
+   "z": -8.05,
+   "y": 4.9,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "라이트덕트 3 (회로 51~70)",
+   "kind": "light",
+   "z": -7.21,
+   "y": 4.9,
+   "x0": -5.3,
+   "x1": 5.3,
+   "assumed": false,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "라이트덕트 4 (회로 71~90)",
+   "kind": "light",
+   "z": -4.62,
+   "y": 4.9,
+   "x0": -5.3,
+   "x1": 5.3,
+   "assumed": false,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "라이트덕트 5 (회로 91~110)",
+   "kind": "light",
+   "z": -3.46,
+   "y": 4.9,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "라이트덕트 6 (회로 111~130)",
+   "kind": "light",
+   "z": -1.23,
+   "y": 4.9,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "라이트덕트 7 (회로 131~146, 객석 위)",
+   "kind": "light",
+   "z": -0.24,
+   "y": 4.9,
+   "x0": -5.5,
+   "x1": 5.0,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "라이트덕트 8 (회로 147~162, 객석 위)",
+   "kind": "light",
+   "z": 1.6,
+   "y": 4.9,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "라이트덕트 9 (회로 163~180, 발코니 앞)",
+   "kind": "light",
+   "z": 3.69,
+   "y": 4.9,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명 발코니 (회로 238~240 + 로비 벽 포켓)",
+   "kind": "light",
+   "z": 5.2,
+   "y": 4.2,
+   "x0": -5.75,
+   "x1": 5.75,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -10.032,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "덧마루 T=15cm: 1×2·1×3·1×6·2×2·2×3·2×4·2×6·3×3·3×4 각4, 3×6 10, 4×6 10, 6×6 5, 받침통 50 (260723 기술정보 p6)",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ETC Halcyon Gold (무빙 스폿, 684W)",
+   "c": 3,
+   "k": "mvp"
+  },
+  {
+   "t": "DTS Nick 1201 (무빙 워시 LED, 450W)",
+   "c": 16,
+   "k": "mvw"
+  },
+  {
+   "t": "ETC Source Four Series 2 LED (171W, 바디)",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "MARUMO FQB-1000WS1 프레넬 1kW",
+   "c": 38,
+   "k": "fresnel"
+  },
+  {
+   "t": "MARUMO FQH-2000W 프레넬 2kW",
+   "c": 9,
+   "k": "fresnel"
+  },
+  {
+   "t": "KUPO PAR64 1kW (CP61/CP62)",
+   "c": 46,
+   "k": "par"
+  },
+  {
+   "t": "PAR46 250W (8개 1세트)",
+   "c": 48,
+   "k": "par"
+  },
+  {
+   "t": "ETC Source Four 750W 바디",
+   "c": 70,
+   "k": "ers"
+  },
+  {
+   "t": "S4 렌즈 19°/26°/36°/50°/70°/줌25-50°",
+   "c": null,
+   "k": ""
+  },
+  {
+   "t": "MARUMO QCU-2 플러드 500W",
+   "c": 10,
+   "k": "cyc"
+  },
+  {
+   "t": "ASTERA Pixel Brick 풋라이트",
+   "c": null,
+   "k": ""
+  },
+  {
+   "t": "PROLIGHT Flood300FC 스트로브",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "헤이즈 KAI SHINE LFA-T2 / 포그 ANTARI Z-1000 / 로우포그 Base FX WS-2000×2 / ANTARI Z-1520 RGB",
+   "c": null,
+   "k": "haze"
+  },
+  {
+   "t": "콘솔 ETC Ion ×2 + Nomad Puck 백업",
+   "c": 3,
+   "k": ""
+  },
+  {
+   "t": "디머 MARUMO MDC 5kW",
+   "c": 240,
+   "k": ""
+  },
+  {
+   "t": "리모트 다이렉트(RD) 스위치 5kW",
+   "c": 40,
+   "k": ""
+  },
+  {
+   "t": "T-pipe 400×1000 (공용)",
+   "c": 17,
+   "k": ""
+  }
+ ]
+}

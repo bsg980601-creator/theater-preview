@@ -1,0 +1,153 @@
+{
+  "wood_floor_light": {
+    "source": "polyhaven",
+    "asset_id": "wood_floor",
+    "url": "https://polyhaven.com/a/wood_floor",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 1.7
+  },
+  "stage_floor_black": {
+    "source": "polyhaven",
+    "asset_id": "black_painted_planks",
+    "url": "https://polyhaven.com/a/black_painted_planks",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 1.6
+  },
+  "brick_red": {
+    "source": "polyhaven",
+    "asset_id": "red_brick",
+    "url": "https://polyhaven.com/a/red_brick",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 1.4
+  },
+  "carpet_grey": {
+    "source": "ambientcg",
+    "asset_id": "Carpet012",
+    "url": "https://ambientcg.com/view?id=Carpet012",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 1.0,
+    "tile_m_note": "est",
+    "note": "diff는 원본(남색)을 무채색으로 변환"
+  },
+  "fabric_upholstery": {
+    "source": "polyhaven",
+    "asset_id": "poly_wool_herringbone",
+    "url": "https://polyhaven.com/a/poly_wool_herringbone",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 0.27
+  },
+  "wood_plywood": {
+    "source": "polyhaven",
+    "asset_id": "plywood",
+    "url": "https://polyhaven.com/a/plywood",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 0.5
+  },
+  "wood_dark": {
+    "source": "ambientcg",
+    "asset_id": "Wood051",
+    "url": "https://ambientcg.com/view?id=Wood051",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 1.0,
+    "tile_m_note": "est"
+  },
+  "plaster_earth": {
+    "source": "polyhaven",
+    "asset_id": "clay_plaster",
+    "url": "https://polyhaven.com/a/clay_plaster",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 2.0
+  },
+  "plaster_white": {
+    "source": "polyhaven",
+    "asset_id": "white_stucco",
+    "url": "https://polyhaven.com/a/white_stucco",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 1.998
+  },
+  "curtain_velvet": {
+    "source": "ambientcg",
+    "asset_id": "Fabric039",
+    "url": "https://ambientcg.com/view?id=Fabric039",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 1.0,
+    "tile_m_note": "est",
+    "note": "벨벳 아님 — 어두운 회색 직물, 앱에서 더 어둡게"
+  },
+  "concrete_dark": {
+    "source": "polyhaven",
+    "asset_id": "hangar_concrete_floor",
+    "url": "https://polyhaven.com/a/hangar_concrete_floor",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 2.0
+  },
+  "paper_hanji": {
+    "source": "ambientcg",
+    "asset_id": "Paper002",
+    "url": "https://ambientcg.com/view?id=Paper002",
+    "license": "CC0",
+    "maps": [
+      "diff",
+      "nor",
+      "rough"
+    ],
+    "tile_m": 0.5,
+    "tile_m_note": "est",
+    "note": "한지 섬유질 아님 — 반점 있는 일반 종이(대체품)"
+  }
+}

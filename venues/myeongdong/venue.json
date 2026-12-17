@@ -1,0 +1,723 @@
+{
+ "id": "myeongdong",
+ "name": "명동예술극장 (Myeongdong Theater)",
+ "glb": "venues/myeongdong/myeongdong.glb",
+ "kind": "proscenium",
+ "seats_spec": 547,
+ "seats_built": 545,
+ "fixtures_built": 47,
+ "info": "명동예술극장 (Myeongdong Theater) — 조사(spec.json) 기반 자동 생성. 좌석 545석. ⚠️ 실측 아님. ⚠️ No.33·34 위치가 도면(10.65·10.89)과 공식(10.081·11.08)이 다르고, Catwalk z는 [가정] — 조명 vwx를 열면 확정 가능",
+ "light_note": "조명: 보유 386대 · 모델에 47대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.4,
+ "screen": [
+  0,
+  2.24,
+  -6.1565
+ ],
+ "dims": {
+  "name": "명동예술극장 (Myeongdong Theater)",
+  "stageW": 20.63,
+  "stageD": 12.31,
+  "stageH": 0.64,
+  "apronD": 0.7,
+  "proW": 11.5,
+  "proH": 7.0,
+  "houseW": 20.6,
+  "houseD": 15.6,
+  "ceilH": 10.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 386,
+ "fit_depth": null,
+ "grid_h": 17.25,
+ "hang_h": 16.64,
+ "assumed_keys": [
+  "ceilH"
+ ],
+ "assumption_count": 16,
+ "sources": [],
+ "build_log": [
+  "[가정] 객석 천장 높이 없음 → 10.0",
+  "[가정] 피트 깊이(아래) 없음 → 2.0",
+  "피트 11.48×2.4 아래 2.0m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 545석 (spec seats_total=547)",
+  "라인셋 38개 (배튼 높이 [가정] 8.84m)",
+  "[가정] −1 일렉트릭 높이 없음 → 8.84m",
+  "[가정] Catwalk 1 높이 없음 → 9.5m",
+  "[가정] Catwalk 2 높이 없음 → 9.5m",
+  "[가정] 1층 박스 붐 L 높이 없음 → 15.3m",
+  "[가정] 1층 박스 붐 R 높이 없음 → 15.3m",
+  "[가정] No.05 일렉트릭 높이 없음 → 8.84m",
+  "[가정] No.12 일렉트릭 높이 없음 → 8.84m",
+  "[가정] No.19 일렉트릭 높이 없음 → 8.84m",
+  "[가정] No.27 일렉트릭 높이 없음 → 8.84m",
+  "[가정] No.30 일렉트릭 높이 없음 → 8.84m",
+  "조명기 47대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 386"
+ ],
+ "rig": [
+  {
+   "name": "−1 일렉트릭",
+   "kind": "light",
+   "z": 0.79,
+   "y": 8.84,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Catwalk 1",
+   "kind": "light",
+   "z": 4.5,
+   "y": 9.5,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 16,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "Catwalk 2",
+   "kind": "light",
+   "z": 7.2,
+   "y": 9.5,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 16,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "2층 발코니 난간",
+   "kind": "light",
+   "z": 14.0,
+   "y": 5.2,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 6,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3층 발코니 난간",
+   "kind": "light",
+   "z": 16.0,
+   "y": 8.9,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 6,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1층 박스 붐 L",
+   "kind": "boom",
+   "z": 6.0,
+   "y": 15.303,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "1층 박스 붐 R",
+   "kind": "boom",
+   "z": 6.0,
+   "y": 15.303,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2층 박스 붐 L",
+   "kind": "boom",
+   "z": 6.0,
+   "y": 4.2,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2층 박스 붐 R",
+   "kind": "boom",
+   "z": 6.0,
+   "y": 4.2,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "팔로우 (3층 뒤)",
+   "kind": "light",
+   "z": 24.0,
+   "y": 9.5,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.05 일렉트릭",
+   "kind": "light",
+   "z": -1.52,
+   "y": 8.84,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.12 일렉트릭",
+   "kind": "light",
+   "z": -3.711,
+   "y": 8.84,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.19 일렉트릭",
+   "kind": "light",
+   "z": -5.947,
+   "y": 8.84,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.27 일렉트릭",
+   "kind": "light",
+   "z": -8.36,
+   "y": 8.84,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "No.30 일렉트릭",
+   "kind": "light",
+   "z": -9.397,
+   "y": 8.84,
+   "x0": -5.25,
+   "x1": 5.25,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막",
+   "kind": "fly",
+   "z": -0.22,
+   "y": 8.84,
+   "x0": -6.73,
+   "x1": 6.73,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.01 하우스 커튼",
+   "kind": "fly",
+   "z": -0.522,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.02",
+   "kind": "fly",
+   "z": -0.794,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.03",
+   "kind": "fly",
+   "z": -1.002,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.04",
+   "kind": "fly",
+   "z": -1.242,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.06",
+   "kind": "fly",
+   "z": -1.915,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.07",
+   "kind": "fly",
+   "z": -2.159,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.08",
+   "kind": "fly",
+   "z": -2.508,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.09",
+   "kind": "fly",
+   "z": -2.804,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.10",
+   "kind": "fly",
+   "z": -3.048,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.11",
+   "kind": "fly",
+   "z": -3.291,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.13",
+   "kind": "fly",
+   "z": -4.081,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.14",
+   "kind": "fly",
+   "z": -4.325,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.15",
+   "kind": "fly",
+   "z": -4.568,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.16",
+   "kind": "fly",
+   "z": -5.065,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.17",
+   "kind": "fly",
+   "z": -5.305,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.18",
+   "kind": "fly",
+   "z": -5.556,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.20",
+   "kind": "fly",
+   "z": -6.346,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.21",
+   "kind": "fly",
+   "z": -6.589,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.22",
+   "kind": "fly",
+   "z": -6.832,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.23",
+   "kind": "fly",
+   "z": -7.079,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.24",
+   "kind": "fly",
+   "z": -7.471,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.25",
+   "kind": "fly",
+   "z": -7.718,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.26",
+   "kind": "fly",
+   "z": -7.972,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.28",
+   "kind": "fly",
+   "z": -8.758,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.29",
+   "kind": "fly",
+   "z": -9.005,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.31",
+   "kind": "fly",
+   "z": -9.792,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.32",
+   "kind": "fly",
+   "z": -10.233,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.33",
+   "kind": "fly",
+   "z": -10.578,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.34",
+   "kind": "fly",
+   "z": -10.822,
+   "y": 8.84,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -12.313,
+  "wall_z": 0.0,
+  "note": "무대 앞쪽 상수는 8.06m까지 넓다(13.81−5.75)",
+  "L": {
+   "w": 4.68,
+   "src": "10.43 − 5.75 [계산]",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.45,
+   "src": "10.20 − 5.75 [계산] (무대 앞쪽은 13.81 − 5.75 = 8.06)",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ETC S4 14°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 19°",
+   "c": 27,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 26°",
+   "c": 42,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 36°",
+   "c": 72,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 50°",
+   "c": 30,
+   "k": "ers"
+  },
+  {
+   "t": "Marumo Fresnel 1.5kW",
+   "c": 60,
+   "k": "fresnel"
+  },
+  {
+   "t": "PAR64",
+   "c": 70,
+   "k": "par"
+  },
+  {
+   "t": "ETC Halcyon",
+   "c": 8,
+   "k": "mvp"
+  },
+  {
+   "t": "ROBE Robin 150",
+   "c": 20,
+   "k": "mvb"
+  },
+  {
+   "t": "Chroma-Q Color Force II",
+   "c": 20,
+   "k": "cyc"
+  },
+  {
+   "t": "ETC S4 LED Series 3",
+   "c": 25,
+   "k": "ers"
+  }
+ ]
+}

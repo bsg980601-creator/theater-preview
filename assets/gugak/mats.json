@@ -1,0 +1,1090 @@
+{
+"mid": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0,
+"img": "wood_mid.jpg",
+"pbr": [
+"wood_mid",
+1,
+1,
+3
+]
+},
+"dark": {
+"color": "#ffffff",
+"rough": 0.45,
+"metal": 0,
+"img": "wood_dark.jpg",
+"pbr": [
+"wood_dark",
+1,
+1,
+3
+]
+},
+"red": {
+"color": "#ffffff",
+"rough": 0.4,
+"metal": 0,
+"img": "wood_red.jpg",
+"pbr": [
+"wood_red",
+0.8,
+1,
+3
+]
+},
+"pale": {
+"color": "#ffffff",
+"rough": 0.55,
+"metal": 0,
+"img": "wood_pale.jpg",
+"pbr": [
+"wood_pale",
+1,
+1,
+3
+]
+},
+"burnt": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0,
+"img": "wood_burnt.jpg",
+"pbr": [
+"wood_burnt",
+1,
+1,
+2
+]
+},
+"bam": {
+"color": "#ffffff",
+"rough": 0.42,
+"metal": 0,
+"img": "bamboo.jpg",
+"pbr": [
+"bamboo",
+1,
+1,
+1
+]
+},
+"bamd": {
+"color": "#ffffff",
+"rough": 0.42,
+"metal": 0,
+"img": "bamboo_dark.jpg",
+"pbr": [
+"bamboo_dark",
+1,
+1,
+1
+]
+},
+"skin": {
+"color": "#ffffff",
+"rough": 0.75,
+"metal": 0,
+"img": "skin.jpg",
+"pbr": [
+"skin",
+0.9,
+1,
+1
+]
+},
+"samtae": {
+"color": "#ffffff",
+"rough": 0.7,
+"metal": 0,
+"img": "samtae.jpg",
+"pbr": [
+"skin",
+0.9,
+1,
+1
+]
+},
+"taeg": {
+"color": "#ffffff",
+"rough": 0.7,
+"metal": 0,
+"img": "taegeuk.jpg",
+"pbr": [
+"skin",
+0.9,
+1,
+1
+]
+},
+"dgb": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0,
+"img": "dragon_blue.jpg",
+"pbr": [
+"dragon_blue",
+1,
+1,
+1
+]
+},
+"dgr": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0,
+"img": "dragon_red.jpg",
+"pbr": [
+"dragon_red",
+1,
+1,
+1
+]
+},
+"dc": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0,
+"img": "dancheong.jpg",
+"pbr": [
+"dancheong",
+1,
+1,
+1
+]
+},
+"dcr": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0,
+"img": "dancheong_red.jpg",
+"pbr": [
+"dancheong_red",
+1,
+1,
+1
+]
+},
+"str": {
+"color": "#efe4c4",
+"rough": 0.5,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"brass": {
+"color": "#fff0d0",
+"rough": 0.42,
+"metal": 0.45,
+"img": null,
+"pbr": [
+"brass",
+0.55,
+2.6,
+2.6,
+"m"
+]
+},
+"brassd": {
+"color": "#b89a68",
+"rough": 0.5,
+"metal": 0.5,
+"img": null,
+"pbr": [
+"brass",
+0.55,
+2.6,
+2.6,
+"m"
+]
+},
+"iron": {
+"color": "#3a3a40",
+"rough": 0.45,
+"metal": 0.3,
+"img": null,
+"pbr": [
+"matte",
+0.25,
+6,
+6,
+"m"
+]
+},
+"steel": {
+"color": "#c3c6cc",
+"rough": 0.3,
+"metal": 0.35,
+"img": null,
+"pbr": [
+"matte",
+0.25,
+6,
+6,
+"m"
+]
+},
+"lred": {
+"color": "#a3201a",
+"rough": 0.28,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"lredd": {
+"color": "#7c1611",
+"rough": 0.35,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"blk": {
+"color": "#121214",
+"rough": 0.4,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"wht": {
+"color": "#f1ece0",
+"rough": 0.6,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"ivory": {
+"color": "#e9dfc4",
+"rough": 0.4,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"navy": {
+"color": "#1f3a6e",
+"rough": 0.75,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"cblue": {
+"color": "#2c5fa0",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"cred": {
+"color": "#c22a22",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"cyel": {
+"color": "#e3b32c",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"cgrn": {
+"color": "#2f7d4a",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"cpink": {
+"color": "#d86a8c",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"shell": {
+"color": "#e0a58f",
+"rough": 0.45,
+"metal": 0,
+"img": null,
+"pbr": [
+"shellm",
+0.6,
+5,
+5,
+"m"
+]
+},
+"cotton": {
+"color": "#ece6d6",
+"rough": 0.9,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"leather": {
+"color": "#6b4426",
+"rough": 0.7,
+"metal": 0,
+"img": null,
+"pbr": [
+"leather",
+0.8,
+5,
+5,
+"m"
+]
+},
+"reed": {
+"color": "#d9c07a",
+"rough": 0.6,
+"metal": 0,
+"img": null,
+"pbr": [
+"bamboo",
+0.8,
+1,
+1
+]
+},
+"green": {
+"color": "#1f6b4c",
+"rough": 0.45,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"jade": {
+"color": "#c9d3c4",
+"rough": 0.35,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"gold": {
+"color": "#fff0c4",
+"rough": 0.42,
+"metal": 0.45,
+"img": null,
+"pbr": [
+"brass",
+0.55,
+2.6,
+2.6,
+"m"
+]
+},
+"bronze": {
+"color": "#9aa88a",
+"rough": 0.6,
+"metal": 0.4,
+"img": null,
+"pbr": [
+"brass",
+0.55,
+2.6,
+2.6,
+"m"
+]
+},
+"rope": {
+"color": "#b79a63",
+"rough": 0.95,
+"metal": 0,
+"img": null,
+"pbr": [
+"rope",
+1,
+1,
+1
+]
+},
+"silkn": {
+"color": "#26344f",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"silk",
+0.7,
+12,
+12,
+"m"
+]
+},
+"silkg": {
+"color": "#3c5a48",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"silk",
+0.7,
+12,
+12,
+"m"
+]
+},
+"silkr": {
+"color": "#6d2230",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"silk",
+0.7,
+12,
+12,
+"m"
+]
+},
+"silkb": {
+"color": "#b9a67c",
+"rough": 0.85,
+"metal": 0,
+"img": null,
+"pbr": [
+"silk",
+0.7,
+12,
+12,
+"m"
+]
+},
+"metal": {
+"color": "#222226",
+"rough": 0.5,
+"metal": 0.3,
+"img": null,
+"pbr": [
+"matte",
+0.25,
+6,
+6,
+"m"
+]
+},
+"grille": {
+"color": "#6a6d72",
+"rough": 0.45,
+"metal": 0.35,
+"img": null,
+"pbr": [
+"grille",
+1,
+14,
+14,
+"m"
+]
+},
+"black2": {
+"color": "#18181b",
+"rough": 0.65,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"foam": {
+"color": "#141416",
+"rough": 0.95,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"rubber": {
+"color": "#222225",
+"rough": 0.9,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"led": {
+"color": "#37c25a",
+"rough": 0.4,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"chrome": {
+"color": "#cfd2d6",
+"rough": 0.25,
+"metal": 0.4,
+"img": null,
+"pbr": [
+"matte",
+0.25,
+6,
+6,
+"m"
+]
+},
+"cloth": {
+"color": "#161618",
+"rough": 0.95,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"hat": {
+"color": "#17171a",
+"rough": 0.85,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"feath": {
+"color": "#f6f4ee",
+"rough": 0.95,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"red2": {
+"color": "#b3261b",
+"rough": 0.6,
+"metal": 0,
+"img": null,
+"pbr": [
+"cloth",
+0.9,
+9,
+9,
+"m"
+]
+},
+"face_w": {
+"color": "#efe6d2",
+"rough": 0.65,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"face_r": {
+"color": "#a92820",
+"rough": 0.6,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"face_d": {
+"color": "#7c2219",
+"rough": 0.6,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"wart": {
+"color": "#d9a23a",
+"rough": 0.5,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"wartb": {
+"color": "#23355e",
+"rough": 0.5,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"lip": {
+"color": "#8e1616",
+"rough": 0.5,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"bone": {
+"color": "#d9caa4",
+"rough": 0.5,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"lotus": {
+"color": "#e48fa6",
+"rough": 0.6,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"lotus2": {
+"color": "#f3c3cd",
+"rough": 0.6,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"leaf": {
+"color": "#2f7a4c",
+"rough": 0.7,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"water": {
+"color": "#2d7d93",
+"rough": 0.35,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"porc": {
+"color": "#e9ece8",
+"rough": 0.25,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"apple": {
+"color": "#b5302a",
+"rough": 0.4,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"pear": {
+"color": "#cfa550",
+"rough": 0.5,
+"metal": 0,
+"img": null,
+"pbr": [
+"lacquer",
+0.8,
+3,
+3,
+"m"
+]
+},
+"rice": {
+"color": "#f2efe6",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"cake": {
+"color": "#c98d73",
+"rough": 0.8,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"wax": {
+"color": "#f4efdf",
+"rough": 0.5,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"flame": {
+"color": "#ffb53a",
+"rough": 0.4,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"p_sansu": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"img": "bp_sansu.jpg",
+"pbr": null
+},
+"p_irwol": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"img": "bp_irwol.jpg",
+"pbr": null
+},
+"p_moran": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"img": "bp_moran.jpg",
+"pbr": null
+},
+"p_sipjang": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"img": "bp_sipjang.jpg",
+"pbr": null
+},
+"p_seoye": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"img": "bp_seoye.jpg",
+"pbr": null
+},
+"p_chaekgado": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"img": "bp_chaekgado.jpg",
+"pbr": null
+},
+"p_mukjuk": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"img": "bp_mukjuk.jpg",
+"pbr": null
+},
+"daeja": {
+"color": "#ffffff",
+"rough": 0.5,
+"metal": 0,
+"img": "daejari.jpg",
+"pbr": [
+"daejari",
+1,
+1,
+1
+]
+},
+"t_hwa": {
+"color": "#ffffff",
+"rough": 0.85,
+"metal": 0,
+"img": "hwamunseok.jpg",
+"pbr": [
+"hwamunseok",
+1,
+1,
+1
+]
+},
+"t_meong": {
+"color": "#ffffff",
+"rough": 0.95,
+"metal": 0,
+"img": "meongseok.jpg",
+"pbr": [
+"meongseok",
+1,
+1,
+1
+]
+},
+"t_bang": {
+"color": "#ffffff",
+"rough": 0.85,
+"metal": 0,
+"img": "bangseok.jpg",
+"pbr": [
+"bangseok",
+1,
+1,
+1
+]
+},
+"t_nong": {
+"color": "#ffffff",
+"rough": 0.85,
+"metal": 0,
+"img": "nonggi.jpg",
+"pbr": null
+},
+"t_pogu": {
+"color": "#ffffff",
+"rough": 0.7,
+"metal": 0,
+"img": "pogu.jpg",
+"pbr": null
+},
+"t_jg": {
+"color": "#ffffff",
+"rough": 0.8,
+"metal": 0,
+"img": "jeongganbo.jpg",
+"pbr": null
+},
+"paper": {
+"color": "#f3ecd8",
+"rough": 0.85,
+"metal": 0,
+"img": null,
+"pbr": [
+"matte",
+0.6,
+5,
+5,
+"m"
+]
+},
+"x_eo": {
+"color": "#ffffff",
+"rough": 0.65,
+"metal": 0,
+"img": "x_eo.jpg",
+"pbr": [
+"x_eo",
+0.9,
+1,
+1
+]
+},
+"x_nagak": {
+"color": "#ffffff",
+"rough": 0.65,
+"metal": 0,
+"img": "x_nagak.jpg",
+"pbr": [
+"x_nagak",
+0.9,
+1,
+1
+]
+},
+"p_baek": {
+"color": "#f4efe2",
+"rough": 0.85,
+"metal": 0,
+"img": null,
+"pbr": null
+},
+"x_tal_yangban": {
+"color": "#ffffff",
+"rough": 0.65,
+"metal": 0,
+"img": "x_tal_yangban.jpg",
+"pbr": [
+"x_tal_yangban",
+0.9,
+1,
+1
+]
+},
+"x_tal_mokjung": {
+"color": "#ffffff",
+"rough": 0.65,
+"metal": 0,
+"img": "x_tal_mokjung.jpg",
+"pbr": [
+"x_tal_mokjung",
+0.9,
+1,
+1
+]
+},
+"x_tal_malttugi": {
+"color": "#ffffff",
+"rough": 0.65,
+"metal": 0,
+"img": "x_tal_malttugi.jpg",
+"pbr": [
+"x_tal_malttugi",
+0.9,
+1,
+1
+]
+}
+}

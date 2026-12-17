@@ -1,0 +1,367 @@
+{
+ "id": "sejong_s",
+ "name": "세종문화회관 세종S씨어터 (Sejong Center S Theater)",
+ "glb": "venues/sejong_s/sejong_s.glb",
+ "kind": "blackbox",
+ "seats_spec": 328,
+ "seats_built": 328,
+ "fixtures_built": 0,
+ "info": "세종문화회관 세종S씨어터 (Sejong Center S Theater) — 조사(spec.json) 기반 자동 생성. 좌석 328석. ⚠️ 실측 아님. ⚠️ 영점선 위치 단면도 3,920 vs 평면도 3,680. 측면 L/R 좌석·2층 갤러리 좌석 z는 좌석도(비례 아님) 위상으로 배분 ±1m. 객석 단 높이는 단면도 판독 ±0.1m",
+ "light_note": "조명: 보유 57대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.45,
+ "screen": [
+  0,
+  1.6,
+  -7.3875
+ ],
+ "dims": {
+  "name": "세종문화회관 세종S씨어터 (Sejong Center S Theater)",
+  "stageW": 14.36,
+  "stageD": 14.78,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 14.36,
+  "proH": 8.85,
+  "houseW": 14.36,
+  "houseD": 15.14,
+  "ceilH": 8.85
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 57,
+ "fit_depth": null,
+ "grid_h": 8.05,
+ "hang_h": 7.1,
+ "assumed_keys": [],
+ "assumption_count": 26,
+ "sources": [],
+ "build_log": [
+  "좌석 생성 328석 (spec seats_total=328)",
+  "라인셋 15개 (배튼 높이 [가정] 8.2m)",
+  "조명 위치 좌표 없음, 건너뜀: 측면 갤러리 Fly Duct 하수/상수",
+  "조명 위치 좌표 없음, 건너뜀: Floor Pocket R&L (리프트용)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 57"
+ ],
+ "rig": [
+  {
+   "name": "텐션와이어그리드 1줄",
+   "kind": "light",
+   "z": -3.15,
+   "y": 6.39,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "텐션와이어그리드 2줄",
+   "kind": "light",
+   "z": -0.75,
+   "y": 6.39,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "텐션와이어그리드 3줄",
+   "kind": "light",
+   "z": 1.65,
+   "y": 6.39,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "텐션와이어그리드 4줄",
+   "kind": "light",
+   "z": 4.05,
+   "y": 6.39,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "텐션와이어그리드 5줄",
+   "kind": "light",
+   "z": 6.45,
+   "y": 6.39,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "텐션와이어그리드 6줄",
+   "kind": "light",
+   "z": 8.85,
+   "y": 6.39,
+   "x0": -7.2,
+   "x1": 7.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 1 (#1 Batten)",
+   "kind": "fly",
+   "z": -4.07,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 2 (#2 Batten)",
+   "kind": "fly",
+   "z": -4.42,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 3 (#3 Batten)",
+   "kind": "fly",
+   "z": -4.82,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 4 (#4 Batten)",
+   "kind": "fly",
+   "z": -5.32,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 5 (#5 Batten)",
+   "kind": "fly",
+   "z": -5.82,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 6 (#6 Batten)",
+   "kind": "fly",
+   "z": -6.32,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 7 (#7 Batten)",
+   "kind": "fly",
+   "z": -6.82,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 8 (#8 Batten)",
+   "kind": "fly",
+   "z": -7.32,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 9 (#9 Batten)",
+   "kind": "fly",
+   "z": -7.82,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 10 (#10 Batten)",
+   "kind": "fly",
+   "z": -8.32,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 11 (#11 Batten)",
+   "kind": "fly",
+   "z": -8.82,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 12 (#12 Batten)",
+   "kind": "fly",
+   "z": -9.32,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 13 (#13 Batten)",
+   "kind": "fly",
+   "z": -10.32,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 14 (#14 Batten)",
+   "kind": "fly",
+   "z": -11.38,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  },
+  {
+   "name": "장치봉 15 (#15 Batten)",
+   "kind": "fly",
+   "z": -11.96,
+   "y": 10.05,
+   "x0": -5.7,
+   "x1": 5.7,
+   "assumed": true,
+   "count": null,
+   "load": 400
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -14.775,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": {
+   "w": 2.0,
+   "h": 7.4,
+   "pairs": 6,
+   "gap": 7.4,
+   "src": "보유 막 «다리막 2×7.4 6조» (p4) · «다리막 설치 시 ±3,700» (p2)",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "머리막 11.4×1.2 6 / 다리막 2×7.4 6조 + 2.15×6 1 / 배경막 백·흑 11.4×7.4 / 측면 가림막 2×2.4 12 (p4)"
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four Zoom 750W 25-50°",
+   "c": 30,
+   "k": "ers"
+  },
+  {
+   "t": "Marumo Fresnel 1.5kW 11-51°",
+   "c": 27,
+   "k": "fresnel"
+  }
+ ]
+}

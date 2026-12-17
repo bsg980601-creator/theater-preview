@@ -1,0 +1,380 @@
+{
+ "id": "edin_niddry_lower",
+ "name": "더스페이스 니드리 로어 (theSpace @ Niddry St, Lower Theatre)",
+ "glb": "venues/edin_niddry_lower/edin_niddry_lower.glb",
+ "kind": "blackbox",
+ "seats_spec": 120,
+ "seats_built": 121,
+ "fixtures_built": 32,
+ "info": "더스페이스 니드리 로어 (theSpace @ Niddry St, Lower Theatre) — 조사(spec.json) 기반 자동 생성. 좌석 121석. ⚠️ 실측 아님. ⚠️ 프린지 8월 배치 기준. 무대 위 높이가 약 2.5m 라 포장막·장대 인형은 높이부터 확인해야 한다. 좌석은 공식 자료끼리 120석과 102석으로 다르다. 방 천장 높이는 가정이다",
+ "light_note": "조명: 보유 36대 · 모델에 32대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 1.92,
+ "screen": [
+  0,
+  1.62,
+  -2.51
+ ],
+ "dims": {
+  "name": "더스페이스 니드리 로어 (theSpace @ Niddry St, Lower Theatre)",
+  "stageW": 8.0,
+  "stageD": 5.02,
+  "stageH": 0.02,
+  "apronD": 0.0,
+  "proW": 8.0,
+  "proH": 2.5,
+  "houseW": 22.64,
+  "houseD": 4.87,
+  "ceilH": 3.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#8a90a6",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#a8a59c",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#35353c",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#35353c",
+   "seat": true
+  },
+  "추가_바닥_카펫_하수": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#8a90a6",
+   "seat": false
+  },
+  "추가_바닥_카펫_상수": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#8a90a6",
+   "seat": false
+  },
+  "추가_막_뒤막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_뒤_하수": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_뒤_상수": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_뒤_상수_비스듬": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_뒤_상수_끝": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_하수객석뒤": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_입구길_안": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_입구길_밖": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_하수보관_앞": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_하수보관_비스듬": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_조정석_뒤": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_조정석_옆": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_조정석_앞": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_상수보관_위": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_상수보관_옆": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_상수보관_비스듬": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 36,
+ "fit_depth": 4.45,
+ "grid_h": 2.5,
+ "hang_h": 2.52,
+ "assumed_keys": [],
+ "assumption_count": 25,
+ "sources": [
+  "https://www.thespaceuk.com/venue-specifications/thespace-niddry-st-lower-theatre",
+  "https://www.thespaceuk.com/edinburgh/thespace-on-niddry-st",
+  "https://www.edfringe.com/for-artists-and-industry/venue-search/spaces/425/thespace-niddry-st"
+ ],
+ "build_log": [
+  "좌석 생성 121석 (spec seats_total=120)",
+  "라인셋 0개 (배튼 높이 [가정] 8.22m)",
+  "조명기 32대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 36"
+ ],
+ "rig": [
+  {
+   "name": "무대 뒤 트러스 (뒷빛)",
+   "kind": "light",
+   "z": -4.22,
+   "y": 2.5,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 가운데 트러스",
+   "kind": "light",
+   "z": -0.62,
+   "y": 2.5,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": 5,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 앞 트러스 (앞빛)",
+   "kind": "light",
+   "z": 2.08,
+   "y": 2.5,
+   "x0": -3.3,
+   "x1": 3.3,
+   "assumed": true,
+   "count": 16,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 트러스 안쪽 A/N",
+   "kind": "light",
+   "z": -3.05,
+   "y": 2.5,
+   "x0": -5.25,
+   "x1": -4.85,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 트러스 옆빛 1",
+   "kind": "light",
+   "z": -2.63,
+   "y": 2.5,
+   "x0": -5.25,
+   "x1": -4.85,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 트러스 가운데 B/M",
+   "kind": "light",
+   "z": -0.67,
+   "y": 2.5,
+   "x0": -5.25,
+   "x1": -4.85,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 트러스 옆빛 2",
+   "kind": "light",
+   "z": -0.3,
+   "y": 2.5,
+   "x0": -5.25,
+   "x1": -4.85,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 트러스 안쪽 A/N",
+   "kind": "light",
+   "z": -3.05,
+   "y": 2.5,
+   "x0": 4.85,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 트러스 옆빛 1",
+   "kind": "light",
+   "z": -2.63,
+   "y": 2.5,
+   "x0": 4.85,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 트러스 가운데 B/M",
+   "kind": "light",
+   "z": -0.67,
+   "y": 2.5,
+   "x0": 4.85,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 트러스 옆빛 2",
+   "kind": "light",
+   "z": -0.3,
+   "y": 2.5,
+   "x0": 4.85,
+   "x1": 5.25,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -4.45,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "500W Fresnel (기본 조명, 초점 고정)",
+   "c": 16,
+   "k": "fresnel"
+  },
+  {
+   "t": "Acclaim F 500W Fresnel (도면 D·K)",
+   "c": 2,
+   "k": "fresnel"
+  },
+  {
+   "t": "LEDJ Spectra Par 12HEX10",
+   "c": 8,
+   "k": "par"
+  },
+  {
+   "t": "Source 4 Jnr Zoom Profile 25-50",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "500W Coda Flood (객석등)",
+   "c": 4,
+   "k": "cyc"
+  }
+ ]
+}

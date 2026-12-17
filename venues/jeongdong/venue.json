@@ -1,0 +1,605 @@
+{
+ "id": "jeongdong",
+ "name": "국립정동극장 (Jeongdong Theater)",
+ "glb": "venues/jeongdong/jeongdong.glb",
+ "kind": "proscenium",
+ "seats_spec": 330,
+ "seats_built": 328,
+ "fixtures_built": 6,
+ "info": "국립정동극장 (Jeongdong Theater) — 조사(spec.json) 기반 자동 생성. 좌석 328석. ⚠️ 실측 아님. ⚠️ 무대 깊이: 공식 10.2m(영점→CYC) vs 평면도 CYC 곡선 10.56m — 배튼 z는 평면도 기준이라 끝쪽이 0.3m 깊게 나올 수 있음",
+ "light_note": "조명: 보유 334대 · 모델에 6대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.9,
+ "screen": [
+  0,
+  2.45,
+  -5.95
+ ],
+ "dims": {
+  "name": "국립정동극장 (Jeongdong Theater)",
+  "stageW": 15.8,
+  "stageD": 11.9,
+  "stageH": 0.85,
+  "apronD": 0.85,
+  "proW": 14.6,
+  "proH": 5.27,
+  "houseW": 15.8,
+  "houseD": 14.6,
+  "ceilH": 7.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 334,
+ "fit_depth": null,
+ "grid_h": 17.55,
+ "hang_h": 14.7,
+ "assumed_keys": [],
+ "assumption_count": 5,
+ "sources": [],
+ "build_log": [
+  "피트 13.8×3.36 아래 3.4m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 328석 (spec seats_total=330)",
+  "라인셋 29개 (배튼 높이 [가정] 7.32m)",
+  "[가정] SUS 1 높이 없음 → 7.32m",
+  "[가정] BORDER LIGHT 높이 없음 → 7.32m",
+  "[가정] SUS 2 높이 없음 → 7.32m",
+  "[가정] SUS 3 높이 없음 → 7.32m",
+  "[가정] SUS 4 높이 없음 → 7.32m",
+  "[가정] UPPER HORIZONT 높이 없음 → 7.32m",
+  "[가정] R.FRONT (프론트 사이드) 높이 없음 → 15.77m",
+  "[가정] L.FRONT (프론트 사이드) 높이 없음 → 15.77m",
+  "[가정] GALLERY 높이 없음 → 7.0m",
+  "조명기 6대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 334"
+ ],
+ "rig": [
+  {
+   "name": "AP 전면천정 조명기(#01)",
+   "kind": "light",
+   "z": 2.08,
+   "y": 6.5,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "CL 객석 천장",
+   "kind": "light",
+   "z": 5.3,
+   "y": 6.8,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": 6,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 1",
+   "kind": "light",
+   "z": -1.74,
+   "y": 7.32,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BORDER LIGHT",
+   "kind": "light",
+   "z": -3.87,
+   "y": 7.32,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 2",
+   "kind": "light",
+   "z": -4.48,
+   "y": 7.32,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 3",
+   "kind": "light",
+   "z": -6.07,
+   "y": 7.32,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUS 4",
+   "kind": "light",
+   "z": -8.57,
+   "y": 7.32,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER HORIZONT",
+   "kind": "light",
+   "z": -9.07,
+   "y": 7.32,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "R.FRONT (프론트 사이드)",
+   "kind": "boom",
+   "z": 3.0,
+   "y": 15.768,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "L.FRONT (프론트 사이드)",
+   "kind": "boom",
+   "z": 3.0,
+   "y": 15.768,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "GALLERY",
+   "kind": "light",
+   "z": -6.5,
+   "y": 7.0,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "FLOOR (상·하수)",
+   "kind": "boom",
+   "z": -4.0,
+   "y": 0.85,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#03 PA 막",
+   "kind": "fly",
+   "z": -0.09,
+   "y": 7.32,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#04 SET 0",
+   "kind": "fly",
+   "z": -0.4,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#05 SET 1",
+   "kind": "fly",
+   "z": -0.74,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#06 LC 1 머리+다리막",
+   "kind": "fly",
+   "z": -1.19,
+   "y": 7.32,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#08 SET 2",
+   "kind": "fly",
+   "z": -2.25,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#09 SET 3",
+   "kind": "fly",
+   "z": -2.52,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#10 LC 2",
+   "kind": "fly",
+   "z": -2.96,
+   "y": 7.32,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#11 SCREEN",
+   "kind": "fly",
+   "z": -3.24,
+   "y": 7.32,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#12 SET 4",
+   "kind": "fly",
+   "z": -3.51,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#15 SET 5",
+   "kind": "fly",
+   "z": -4.86,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#16 SET 6",
+   "kind": "fly",
+   "z": -5.16,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#17 LC 3",
+   "kind": "fly",
+   "z": -5.39,
+   "y": 7.32,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#18 SET 7",
+   "kind": "fly",
+   "z": -5.63,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#21 SET 9",
+   "kind": "fly",
+   "z": -6.76,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#22 SET 10",
+   "kind": "fly",
+   "z": -7.04,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#23 LC 4",
+   "kind": "fly",
+   "z": -7.59,
+   "y": 7.32,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#24 SET 11",
+   "kind": "fly",
+   "z": -7.9,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#28 LC 5",
+   "kind": "fly",
+   "z": -9.54,
+   "y": 7.32,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#29 SET 13",
+   "kind": "fly",
+   "z": -9.91,
+   "y": 7.32,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  },
+  {
+   "name": "#31 CYC (고정)",
+   "kind": "fly",
+   "z": -10.56,
+   "y": 7.32,
+   "x0": -6.75,
+   "x1": 6.75,
+   "assumed": true,
+   "count": null,
+   "load": "0~10: 500 / 11·13: 200 (고정전용)"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.2,
+  "wall_z": 0.0,
+  "note": "상수 공간 없음 — 대도구 전환 불가(라이더 p2). 무대 뒤쪽 하수에 약 10×6m 빈 공간(z −4~−10.6, 평면도 판독)",
+  "L": {
+   "w": 0.6,
+   "src": "평면도 실측 [판독] 프로시니엄 끝~하수 벽(무대 앞쪽). 무대 뒤쪽 하수(−x)에 약 10m×6m 빈 공간(z −4~−10.6) 있음",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.6,
+   "src": "무대 테크니컬 라이더(241022, 본문 2023.1.18판) p2 «무대 상수 공간 없음 — 대도구 전환 불가», 평면도 실측 [판독]",
+   "assumed": false
+  },
+  "legs": {
+   "w": 3.0,
+   "h": 6.8,
+   "assumed": true,
+   "src": "라이더 p5 «2.6~3.5 × 6.1~7.5m 여러 종» → 가운데 값 [가정]",
+   "pairs": null
+  },
+  "leg_rigs": [
+   "#06 LC 1 머리+다리막",
+   "#10 LC 2",
+   "#17 LC 3",
+   "#23 LC 4",
+   "#28 LC 5"
+  ],
+  "leg_rig_note": "#06 LC 1 원문 «머리+다리막» — LC 2~5도 같은 다리막 배튼으로 봄 [판독 ⚠️ 확인 필요]",
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "ETC Source Four 26°",
+   "c": 49,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 36°",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 50°",
+   "c": 29,
+   "k": "ers"
+  },
+  {
+   "t": "ADB F101 1kW Fresnel",
+   "c": 40,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB C201 2kW PC",
+   "c": 17,
+   "k": ""
+  },
+  {
+   "t": "PAR64 (CP60 6·CP61 18·CP62 58·CP95 6)",
+   "c": 88,
+   "k": "par"
+  },
+  {
+   "t": "KUPO PAR46 250W",
+   "c": 32,
+   "k": "par"
+  },
+  {
+   "t": "영화 500W Upper Flood",
+   "c": 33,
+   "k": "cyc"
+  },
+  {
+   "t": "Robert Juliat Buxie 575W 팔로우",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Acme Xperior 16R BSW III (빔 무빙)",
+   "c": 6,
+   "k": "mvb"
+  },
+  {
+   "t": "Vari-Lite VL3500 Spot",
+   "c": 8,
+   "k": "mvp"
+  },
+  {
+   "t": "Vari-Lite VLZ Profile",
+   "c": 8,
+   "k": "mvp"
+  },
+  {
+   "t": "Vari-Lite VL2600 Wash",
+   "c": 5,
+   "k": "mvw"
+  },
+  {
+   "t": "Acme CM-300ZR II",
+   "c": 3,
+   "k": ""
+  },
+  {
+   "t": "Panasonic PT-EX16KE 프로젝터 16,000 ANSI",
+   "c": 2,
+   "k": ""
+  }
+ ]
+}

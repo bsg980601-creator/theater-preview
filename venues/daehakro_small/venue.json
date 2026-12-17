@@ -1,0 +1,621 @@
+{
+ "id": "daehakro_small",
+ "name": "대학로예술극장 소극장 (Daehakro Arts Theater Small Hall)",
+ "glb": "venues/daehakro_small/daehakro_small.glb",
+ "kind": "blackbox",
+ "seats_spec": 132,
+ "seats_built": 132,
+ "fixtures_built": 0,
+ "info": "대학로예술극장 소극장 (Daehakro Arts Theater Small Hall) — 조사(spec.json) 기반 자동 생성. 좌석 132석. ⚠️ 실측 아님. ⚠️ 그리드 파이프의 z 시작점과 갤러리·행거 위치는 [가정] — 회로도(dwg)를 열면 확정 가능",
+ "light_note": "조명: 보유 330대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.8,
+ "screen": [
+  0,
+  1.6,
+  -7.375
+ ],
+ "dims": {
+  "name": "대학로예술극장 소극장 (Daehakro Arts Theater Small Hall)",
+  "stageW": 11.36,
+  "stageD": 14.75,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 11.36,
+  "proH": 5.4,
+  "houseW": 12.25,
+  "houseD": 4.9,
+  "ceilH": 5.4
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 330,
+ "fit_depth": null,
+ "grid_h": 5.4,
+ "hang_h": 5.4,
+ "assumed_keys": [],
+ "assumption_count": 40,
+ "sources": [],
+ "build_log": [
+  "좌석 생성 132석 (spec seats_total=132)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "[가정] 사이드 라이트 행거 (10개) 높이 없음 → 4.59m",
+  "[가정] 레그 타워 상수 높이 없음 → 4.59m",
+  "[가정] 레그 타워 하수 높이 없음 → 4.59m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 330"
+ ],
+ "rig": [
+  {
+   "name": "그리드 파이프 1",
+   "kind": "light",
+   "z": -14.5,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 2",
+   "kind": "light",
+   "z": -13.95,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 3",
+   "kind": "light",
+   "z": -13.4,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 4",
+   "kind": "light",
+   "z": -12.85,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 5",
+   "kind": "light",
+   "z": -12.3,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 6",
+   "kind": "light",
+   "z": -11.75,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 7",
+   "kind": "light",
+   "z": -11.2,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 8",
+   "kind": "light",
+   "z": -10.65,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 9",
+   "kind": "light",
+   "z": -10.1,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 10",
+   "kind": "light",
+   "z": -9.55,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 11",
+   "kind": "light",
+   "z": -9.0,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 12",
+   "kind": "light",
+   "z": -8.45,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 13",
+   "kind": "light",
+   "z": -7.9,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 14",
+   "kind": "light",
+   "z": -7.35,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 15",
+   "kind": "light",
+   "z": -6.8,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 16",
+   "kind": "light",
+   "z": -6.25,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 17",
+   "kind": "light",
+   "z": -5.7,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 18",
+   "kind": "light",
+   "z": -5.15,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 19",
+   "kind": "light",
+   "z": -4.6,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 20",
+   "kind": "light",
+   "z": -4.05,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 21",
+   "kind": "light",
+   "z": -3.5,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 22",
+   "kind": "light",
+   "z": -2.95,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 23",
+   "kind": "light",
+   "z": -2.4,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 24",
+   "kind": "light",
+   "z": -1.85,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 25",
+   "kind": "light",
+   "z": -1.3,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 26",
+   "kind": "light",
+   "z": -0.75,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 27",
+   "kind": "light",
+   "z": -0.2,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 28",
+   "kind": "light",
+   "z": 0.35,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 29",
+   "kind": "light",
+   "z": 0.9,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 30",
+   "kind": "light",
+   "z": 1.45,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 31",
+   "kind": "light",
+   "z": 2.0,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 32",
+   "kind": "light",
+   "z": 2.55,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 파이프 33",
+   "kind": "light",
+   "z": 3.1,
+   "y": 5.4,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "사이드 라이트 행거 (10개)",
+   "kind": "boom",
+   "z": -6.0,
+   "y": 4.59,
+   "x0": -5.18,
+   "x1": 5.18,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "레그 타워 상수",
+   "kind": "boom",
+   "z": -0.5,
+   "y": 4.59,
+   "x0": -5.18,
+   "x1": 5.18,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "레그 타워 하수",
+   "kind": "boom",
+   "z": -0.5,
+   "y": 4.59,
+   "x0": -5.18,
+   "x1": 5.18,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -14.75,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "상수 2.26×0.45×4.87, 하수 2.16, 행잉 파이프 5.02 (기술정보)"
+ },
+ "lights": [
+  {
+   "t": "ETC Halcyon Gold",
+   "c": 3,
+   "k": "mvp"
+  },
+  {
+   "t": "DTS Nick 1201",
+   "c": 16,
+   "k": "mvw"
+  },
+  {
+   "t": "ETC S4 LED Series 3",
+   "c": 26,
+   "k": "ers"
+  },
+  {
+   "t": "S4 LED Fresnel adapter",
+   "c": 11,
+   "k": ""
+  },
+  {
+   "t": "Marumo FQB 1kW",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "Marumo MSM 1.5kW",
+   "c": 30,
+   "k": ""
+  },
+  {
+   "t": "PAR64",
+   "c": 51,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 55,
+   "k": "par"
+  },
+  {
+   "t": "ETC S4 19°",
+   "c": 7,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 26°",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 36°",
+   "c": 27,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 50°",
+   "c": 41,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 70°",
+   "c": 3,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 zoom 25–50",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "QCU-2",
+   "c": 10,
+   "k": "cyc"
+  }
+ ]
+}

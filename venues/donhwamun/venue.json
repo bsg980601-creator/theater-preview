@@ -1,0 +1,782 @@
+{
+ "id": "donhwamun",
+ "name": "서울돈화문국악당 (Seoul Donhwamun Traditional Theater)",
+ "glb": "venues/donhwamun/donhwamun.glb",
+ "kind": "hanok",
+ "seats_spec": 140,
+ "seats_built": 138,
+ "fixtures_built": 0,
+ "info": "서울돈화문국악당 (Seoul Donhwamun Traditional Theater) — 조사(spec.json) 기반 자동 생성. 좌석 138석. ⚠️ 실측 아님. ⚠️ 단면도가 공개되지 않아 객석 단 높이·천장·조명 걸이 높이는 실내 사진 역산값(±0.1~0.4m)이고 무대 높이는 [가정]. 매달 높이가 빠듯한 장치는 극장에 꼭 확인. 실제 천장은 평평한 나무 살 천장인데 모델은 낮은 맞배지붕으로 그린다",
+ "light_note": "조명: 보유 51대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.7,
+ "screen": [
+  0,
+  1.6500000000000001,
+  -3.61
+ ],
+ "dims": {
+  "name": "서울돈화문국악당 (Seoul Donhwamun Traditional Theater)",
+  "stageW": 11.78,
+  "stageD": 7.22,
+  "stageH": 0.05,
+  "apronD": 0.0,
+  "proW": 11.78,
+  "proH": 4.4,
+  "houseW": 12.26,
+  "houseD": 9.87,
+  "ceilH": 5.9
+ },
+ "textures": {
+  "무대마루": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#6a6570",
+   "seat": false
+  },
+  "마루": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "흙벽": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#c08a50",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#c08a50",
+   "seat": false
+  },
+  "목재": {
+   "set": "wood_floor_light",
+   "tile": 1.0,
+   "tint": "#b8742f",
+   "seat": false
+  },
+  "개판": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#b8783e",
+   "seat": false
+  },
+  "천장재": {
+   "set": "wood_dark",
+   "tile": 1.0,
+   "tint": "#8a4a2a",
+   "seat": false
+  },
+  "한지창호": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#f3ead6",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff3c53",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#b98a58",
+   "seat": true
+  },
+  "추가_단_열2_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_5": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_6": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_7": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_8": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_9": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_10": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_11": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_12": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_13": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열2_14": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단2_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단2_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단2_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단2_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_5": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_6": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_7": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_8": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_9": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_10": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_11": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열3_12": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단3_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단3_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_5": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_6": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_7": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_8": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_9": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열4_10": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단4_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단4_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열5_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열5_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열5_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열5_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열5_5": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열5_6": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열5_7": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열5_8": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단5_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단5_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열6_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열6_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열6_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열6_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열6_5": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열6_6": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열6_7": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단6_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단6_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열7_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열7_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열7_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열7_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열7_5": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열7_6": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열7_7": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단7_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단7_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열8_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열8_2": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열8_3": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열8_4": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열8_5": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_열8_6": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_계단8_1": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_단_뒤바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b4aea6",
+   "seat": false
+  },
+  "추가_벽_벽돌하수": {
+   "set": "plaster_white",
+   "tile": 1.0,
+   "tint": "#b9b2a6",
+   "seat": false
+  },
+  "추가_벽_벽돌상수": {
+   "set": "plaster_white",
+   "tile": 1.0,
+   "tint": "#b9b2a6",
+   "seat": false
+  },
+  "추가_벽_나무띠하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#c08a50",
+   "seat": false
+  },
+  "추가_벽_나무띠상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#c08a50",
+   "seat": false
+  },
+  "추가_벽_모따기하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#c08a50",
+   "seat": false
+  },
+  "추가_벽_모따기상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#c08a50",
+   "seat": false
+  },
+  "추가_창호_윗살하수": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#e2cfae",
+   "seat": false
+  },
+  "추가_창호_윗살상수": {
+   "set": "paper_hanji",
+   "tile": 0.8,
+   "tint": "#e2cfae",
+   "seat": false
+  },
+  "추가_무대벽_사선하수": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_무대벽_사선상수": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 51,
+ "fit_depth": null,
+ "grid_h": 5.3,
+ "hang_h": 4.75,
+ "assumed_keys": [
+  "hang",
+  "proH"
+ ],
+ "assumption_count": 12,
+ "sources": [
+  "https://www.sgtt.kr/center/donhwamun_gugakdang (시설안내·사진, 열람 2026-12-16)",
+  "https://www.sgtt.kr/center/rent_guide_05 (무대기술자료·좌석배치도, 열람 2026-12-16)"
+ ],
+ "build_log": [
+  "좌석 생성 138석 (spec seats_total=140)",
+  "라인셋 0개 (배튼 높이 [가정] 8.25m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 51"
+ ],
+ "rig": [
+  {
+   "name": "Ceiling Light Batten",
+   "kind": "light",
+   "z": 1.47,
+   "y": 5.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Apron Light Batten",
+   "kind": "light",
+   "z": -1.83,
+   "y": 4.7,
+   "x0": -3.6,
+   "x1": 3.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Set Batten (장치봉)",
+   "kind": "light",
+   "z": -4.62,
+   "y": 4.7,
+   "x0": -3.6,
+   "x1": 3.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Suspension Light Batten",
+   "kind": "light",
+   "z": -5.02,
+   "y": 4.7,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Upper Horizontal Light Batten",
+   "kind": "light",
+   "z": -6.78,
+   "y": 4.7,
+   "x0": -3.6,
+   "x1": 3.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -7.22,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": {
+   "w": 1.5,
+   "h": 4.4,
+   "pairs": 1,
+   "src": "폭 [판독] refs/무대기술자료_unzip/서울돈화문국악당_평면도.pdf 물결선(z −5.42, 좌우 한 장씩), 높이 [가정]",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "다리막 1조(평면도), 롤스크린 6×5m 1. 막 목록은 공식 자료에 없음"
+ },
+ "lights": [
+  {
+   "t": "ROXX Icon F6 LED Fresnel 400W",
+   "c": 5,
+   "k": "fresnel"
+  },
+  {
+   "t": "Chauvet Ovation FD-205 LED Fresnel 230W",
+   "c": 8,
+   "k": "fresnel"
+  },
+  {
+   "t": "Hansam LED Fresnel 135W",
+   "c": 14,
+   "k": "fresnel"
+  },
+  {
+   "t": "ETC Source Four 750W",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "Martin ERA 600 Performance (Moving Spot)",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "Martin MAC Aura XB (Moving Wash)",
+   "c": 6,
+   "k": "mvw"
+  },
+  {
+   "t": "Antari Z-350 Fazer (haze)",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

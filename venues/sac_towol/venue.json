@@ -1,0 +1,1881 @@
+{
+ "id": "sac_towol",
+ "name": "예술의전당 CJ 토월극장 (SAC CJ Towol Theater)",
+ "glb": "venues/sac_towol/sac_towol.glb",
+ "kind": "proscenium",
+ "seats_spec": 1004,
+ "seats_built": 1004,
+ "fixtures_built": 130,
+ "info": "예술의전당 CJ 토월극장 (SAC CJ Towol Theater) — 조사(spec.json) 기반 자동 생성. 좌석 1004석. ⚠️ 실측 아님. ⚠️ 하수쪽 왜건무대(중심에서 27.1m)와 후무대(깊이 약 14m 추가)는 문이 닫힌 상태로 빠져 있다. 측면 슬롯·래더 조명 위치는 가정이다",
+ "light_note": "조명: 보유 523대 · 모델에 130대 작도",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.9,
+ "screen": [
+  0,
+  2.6,
+  -7.415
+ ],
+ "dims": {
+  "name": "예술의전당 CJ 토월극장 (SAC CJ Towol Theater)",
+  "stageW": 34.0,
+  "stageD": 14.83,
+  "stageH": 1.0,
+  "apronD": 0.23,
+  "proW": 15.4,
+  "proH": 7.9,
+  "houseW": 26.6,
+  "houseD": 20.97,
+  "ceilH": 15.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.5,
+   "tint": "#c08a48",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "wood_plywood",
+   "tile": 2.0,
+   "tint": "#5a3a28",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#1f4a44",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff8872",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_단_1층통로2하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로2상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로3하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로3상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로4하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로4상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로5하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로5상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로6하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로6상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로7하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로7상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로8하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로8상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로9하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로9상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로10하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로10상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로11하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로11상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로12하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로12상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로13하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로13상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로14하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_1층통로14상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역3": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역3": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역4": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역4": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역5-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역5-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역5-3": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역5-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역5-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역5-3": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역6-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역6-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역6-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역6-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역7-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역7-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역7-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역7-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역8-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역8-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역8-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역8-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역9-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역9-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역9-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역9-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역10": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역10": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층A구역9휠": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층C구역9휠": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층휠체어하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층휠체어상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로5하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로5상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로6하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로6상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로7하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로7상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로8하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로8상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로9하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_2층통로9상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역3-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역3-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역3-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역3-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역4-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역4-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역4-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역4-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역5-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역5-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역5-3": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역5-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역5-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역5-3": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역6-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역6-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역6-1": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역6-2": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층A구역7": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층C구역7": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층통로3하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층통로3상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층통로4하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층통로4상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층통로5하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층통로5상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층통로6하수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_단_3층통로6상수": {
+   "set": "wood_floor_light",
+   "tile": 1.5,
+   "tint": "#a8743c",
+   "seat": false
+  },
+  "추가_난간_2층하수1": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층하수2": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층하수3": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층하수4": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층하수5": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층하수6": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층상수1": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층상수2": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층상수3": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층상수4": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층상수5": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_2층상수6": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층하수1": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층하수2": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층하수3": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층하수4": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층하수5": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층상수1": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층상수2": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층상수3": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층상수4": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  },
+  "추가_난간_3층상수5": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#e0c48a",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 523,
+ "fit_depth": 14.53,
+ "grid_h": 24.6,
+ "hang_h": 21.5,
+ "assumed_keys": [],
+ "assumption_count": 34,
+ "sources": [
+  "예술의전당 공식 CJ 토월극장 페이지(sac.or.kr cjTowolTheater, official_page.html, 2026-12-16 열람)",
+  "817355_Towol_Stage_Plan_2026-2.pdf",
+  "817350(무대 기계)",
+  "814591(무대 장치)",
+  "814648(조명)",
+  "822922(조명 회로도)",
+  "perform_seat7.jpg·perform_seat8.jpg"
+ ],
+ "build_log": [
+  "피트 13.5×3.9 아래 2.5m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 1004석 (spec seats_total=1004)",
+  "라인셋 57개 (배튼 높이 [가정] 10.1m)",
+  "조명기 130대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 523"
+ ],
+ "rig": [
+  {
+   "name": "1 F.O.H 객석 천장 브릿지",
+   "kind": "light",
+   "z": 13.5,
+   "y": 15.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": 17,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "2 F.O.H (L/R 뒤쪽 투광실)",
+   "kind": "light",
+   "z": 20.6,
+   "y": 15.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": 17,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "2층 발코니 난간",
+   "kind": "light",
+   "z": 14.9,
+   "y": 6.1,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3층 발코니 난간",
+   "kind": "light",
+   "z": 15.9,
+   "y": 10.5,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "프로시니엄 브릿지(조명 브릿지)",
+   "kind": "light",
+   "z": -2.6,
+   "y": 9.9,
+   "x0": -7.7,
+   "x1": 7.7,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    1.0,
+    8.9
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "객석 사이드슬롯 1 하수 하",
+   "kind": "light",
+   "z": 4.6,
+   "y": 7.5,
+   "x0": -9.6,
+   "x1": -8.6,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "객석 사이드슬롯 1 하수 상",
+   "kind": "light",
+   "z": 4.6,
+   "y": 10.5,
+   "x0": -9.6,
+   "x1": -8.6,
+   "assumed": true,
+   "count": 5,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "객석 사이드슬롯 1 상수 하",
+   "kind": "light",
+   "z": 4.6,
+   "y": 7.5,
+   "x0": 8.6,
+   "x1": 9.6,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "객석 사이드슬롯 1 상수 상",
+   "kind": "light",
+   "z": 4.6,
+   "y": 10.5,
+   "x0": 8.6,
+   "x1": 9.6,
+   "assumed": true,
+   "count": 5,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "객석 사이드슬롯 2 하수 하",
+   "kind": "light",
+   "z": 8.6,
+   "y": 8.5,
+   "x0": -10.2,
+   "x1": -9.2,
+   "assumed": true,
+   "count": 3,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "객석 사이드슬롯 2 하수 상",
+   "kind": "light",
+   "z": 8.6,
+   "y": 11.5,
+   "x0": -10.2,
+   "x1": -9.2,
+   "assumed": true,
+   "count": 5,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "객석 사이드슬롯 2 상수 하",
+   "kind": "light",
+   "z": 8.6,
+   "y": 8.5,
+   "x0": 9.2,
+   "x1": 10.2,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "객석 사이드슬롯 2 상수 상",
+   "kind": "light",
+   "z": 8.6,
+   "y": 11.5,
+   "x0": 9.2,
+   "x1": 10.2,
+   "assumed": true,
+   "count": 5,
+   "y_range": null,
+   "count_assumed": true
+  },
+  {
+   "name": "조명 래더(타워) 1 (좌·우)",
+   "kind": "boom",
+   "z": -3.5,
+   "y": 9.4,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": 14,
+   "y_range": [
+    0.5,
+    8.4
+   ],
+   "count_assumed": true
+  },
+  {
+   "name": "조명 래더(타워) 2 (좌·우)",
+   "kind": "boom",
+   "z": -5.97,
+   "y": 9.4,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": 14,
+   "y_range": [
+    0.5,
+    8.4
+   ],
+   "count_assumed": true
+  },
+  {
+   "name": "조명 래더(타워) 3 (좌·우)",
+   "kind": "boom",
+   "z": -8.5,
+   "y": 9.4,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": 16,
+   "y_range": [
+    0.5,
+    8.4
+   ],
+   "count_assumed": true
+  },
+  {
+   "name": "조명 래더(타워) 4 (좌·우)",
+   "kind": "boom",
+   "z": -12.85,
+   "y": 9.4,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": 14,
+   "y_range": [
+    0.5,
+    8.4
+   ],
+   "count_assumed": true
+  },
+  {
+   "name": "팔로우 스포트실",
+   "kind": "light",
+   "z": 20.8,
+   "y": 14.9,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막",
+   "kind": "fly",
+   "z": -1.03,
+   "y": 10.1,
+   "x0": -8.25,
+   "x1": 8.25,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "하우스커튼(주막)",
+   "kind": "fly",
+   "z": -1.456,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#1 장치봉",
+   "kind": "fly",
+   "z": -1.755,
+   "y": 10.1,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#2 장치봉",
+   "kind": "fly",
+   "z": -3.243,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#3 장치봉",
+   "kind": "fly",
+   "z": -3.439,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#4 장치봉",
+   "kind": "fly",
+   "z": -3.634,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#5 장치봉",
+   "kind": "fly",
+   "z": -3.828,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#6 장치봉",
+   "kind": "fly",
+   "z": -4.023,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#7 장치봉",
+   "kind": "fly",
+   "z": -4.218,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#8 장치봉",
+   "kind": "fly",
+   "z": -4.412,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#9 장치봉",
+   "kind": "fly",
+   "z": -4.607,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#10 장치봉",
+   "kind": "fly",
+   "z": -4.802,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#11 장치봉",
+   "kind": "fly",
+   "z": -4.996,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#12 장치봉",
+   "kind": "fly",
+   "z": -5.196,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#13 장치봉",
+   "kind": "fly",
+   "z": -5.555,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#14 장치봉",
+   "kind": "fly",
+   "z": -5.75,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#16 장치봉",
+   "kind": "fly",
+   "z": -6.139,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#17 장치봉",
+   "kind": "fly",
+   "z": -6.334,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#18 장치봉",
+   "kind": "fly",
+   "z": -6.529,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#19 장치봉",
+   "kind": "fly",
+   "z": -6.723,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#20 장치봉",
+   "kind": "fly",
+   "z": -6.919,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#21 장치봉",
+   "kind": "fly",
+   "z": -7.114,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#22 장치봉",
+   "kind": "fly",
+   "z": -7.304,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#23 장치봉",
+   "kind": "fly",
+   "z": -7.503,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#24 장치봉",
+   "kind": "fly",
+   "z": -7.698,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#25 장치봉",
+   "kind": "fly",
+   "z": -8.047,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#26 장치봉",
+   "kind": "fly",
+   "z": -8.243,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#27 장치봉",
+   "kind": "fly",
+   "z": -8.438,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#28 장치봉",
+   "kind": "fly",
+   "z": -8.631,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#29 장치봉",
+   "kind": "fly",
+   "z": -8.822,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#30 장치봉",
+   "kind": "fly",
+   "z": -9.015,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#31 장치봉",
+   "kind": "fly",
+   "z": -9.211,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#32 장치봉",
+   "kind": "fly",
+   "z": -9.411,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#33 장치봉",
+   "kind": "fly",
+   "z": -9.6,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#34 장치봉",
+   "kind": "fly",
+   "z": -9.795,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#35 장치봉",
+   "kind": "fly",
+   "z": -9.995,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#36 장치봉",
+   "kind": "fly",
+   "z": -10.184,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#37 장치봉",
+   "kind": "fly",
+   "z": -10.539,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#38 장치봉",
+   "kind": "fly",
+   "z": -10.733,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#39 장치봉",
+   "kind": "fly",
+   "z": -10.929,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#40 장치봉",
+   "kind": "fly",
+   "z": -11.129,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#41 장치봉",
+   "kind": "fly",
+   "z": -11.324,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#42 장치봉",
+   "kind": "fly",
+   "z": -11.517,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#43 장치봉",
+   "kind": "fly",
+   "z": -11.713,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#44 장치봉",
+   "kind": "fly",
+   "z": -11.908,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#45 장치봉",
+   "kind": "fly",
+   "z": -12.102,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#46 장치봉",
+   "kind": "fly",
+   "z": -12.297,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#47 장치봉",
+   "kind": "fly",
+   "z": -12.492,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#48 장치봉",
+   "kind": "fly",
+   "z": -12.686,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#49 장치봉",
+   "kind": "fly",
+   "z": -13.037,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#50 장치봉",
+   "kind": "fly",
+   "z": -13.291,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#51 장치봉",
+   "kind": "fly",
+   "z": -13.54,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#52 장치봉",
+   "kind": "fly",
+   "z": -13.784,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#53 장치봉",
+   "kind": "fly",
+   "z": -14.035,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#54 장치봉",
+   "kind": "fly",
+   "z": -14.284,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  },
+  {
+   "name": "#55 장치봉",
+   "kind": "fly",
+   "z": -14.534,
+   "y": 10.1,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": 700
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -14.83,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.3,
+   "src": "무대 평면도(817355 p2, 251127ver, A3 1/150 = 18.898pt/m) 하수: 사운드도어(13.5×9m) 닫힘 x≈−12.0 까지 [판독 ±0.2m], 문을 열면 중심에서 27.1m → 소대 19.4m. 도면의 «우측 무대»는 배우 기준 오른쪽 = 객석에서 왼쪽",
+   "assumed": false
+  },
+  "R": {
+   "w": 9.3,
+   "src": "17.0 − 7.7 [계산], 무대 평면도(817355 p2, 251127ver, A3 1/150 = 18.898pt/m) 벽 [판독 ±0.1m]; x 12.0~12.9 에 기둥",
+   "assumed": false
+  },
+  "legs": {
+   "w": 3.0,
+   "h": 10.0,
+   "pairs": 5,
+   "src": "무대 장치 목록(814591, 2025.12.02) 다리막 3×10m 5조",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "공식 무대 장치 목록(814591)에 덧마루 없음 — 극장에 확인 필요",
+  "stock_legs": "머리막 18×3 5장 / 다리막 3×10 5조 / 영사막 17×10 / 전장막(흑) 17×10 2장 / 샤막 17×10 백 1·회 1 (무대 장치 목록(814591, 2025.12.02))"
+ },
+ "lights": [
+  {
+   "t": "ADB DS 201 2kW 16~32°",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "ADB DN 201 2kW 10~23° (F.O.H)",
+   "c": 34,
+   "k": ""
+  },
+  {
+   "t": "ADB DN 201 2kW 10~23° (슬롯)",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "ADB DS 101 1kW 18~38° (타워)",
+   "c": 16,
+   "k": ""
+  },
+  {
+   "t": "ADB DN 101 1kW 12~20° (타워)",
+   "c": 42,
+   "k": ""
+  },
+  {
+   "t": "ADB DN 101 1kW 12~20° (슬롯)",
+   "c": 24,
+   "k": ""
+  },
+  {
+   "t": "ADB DVW 205 2kW 30~54°",
+   "c": 3,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 750W 19°",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 750W 26°",
+   "c": 32,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 750W 36°",
+   "c": 32,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 750W 50°",
+   "c": 14,
+   "k": "ers"
+  },
+  {
+   "t": "ADB C203 2kW PC",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "ADB C101 1kW PC",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "ADB SH50S 5kW Fresnel",
+   "c": 6,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB F201 2kW Fresnel",
+   "c": 14,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB F101 1kW Fresnel",
+   "c": 68,
+   "k": "fresnel"
+  },
+  {
+   "t": "PAR64 1kW (Kupo)",
+   "c": 152,
+   "k": "par"
+  },
+  {
+   "t": "Martin Atomic 3000 스트로브",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "USHIO XENON 2kW 팔로우",
+   "c": 4,
+   "k": "follow"
+  },
+  {
+   "t": "ARRI Daylight Compact 4kW HMI Fresnel",
+   "c": 2,
+   "k": "fresnel"
+  },
+  {
+   "t": "ADB ACP 1004C 1.25kW×4 사이크",
+   "c": 9,
+   "k": ""
+  },
+  {
+   "t": "ADB ACP 1004H 1.25kW×4 사이크",
+   "c": 11,
+   "k": ""
+  },
+  {
+   "t": "Antari HZ-500 헤이즈",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Martin Magnum 2500 헤이즈",
+   "c": 2,
+   "k": "haze"
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "id": "edin_dancebase1",
+ "name": "댄스베이스 1 (Assembly @ Dance Base, Dance Base One)",
+ "glb": "venues/edin_dancebase1/edin_dancebase1.glb",
+ "kind": "blackbox",
+ "seats_spec": 72,
+ "seats_built": 72,
+ "fixtures_built": 44,
+ "info": "댄스베이스 1 (Assembly @ Dance Base, Dance Base One) — 조사(spec.json) 기반 자동 생성. 좌석 72석. ⚠️ 실측 아님. ⚠️ 프린지 8월 배치 기준. 객석 단 높이와 방 천장 높이는 공식 자료가 없어 사진으로 추정했다. 공식 치수도 «평균·대략»이라 세트가 빠듯하면 극장에 확인해야 한다",
+ "light_note": "조명: 보유 48대 · 모델에 44대 작도 · 기본 조명은 위치·초점 고정, 추가는 유료 대여",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 2.9,
+ "screen": [
+  0,
+  1.6,
+  -3.75
+ ],
+ "dims": {
+  "name": "댄스베이스 1 (Assembly @ Dance Base, Dance Base One)",
+  "stageW": 9.0,
+  "stageD": 7.5,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 9.0,
+  "proH": 5.0,
+  "houseW": 15.67,
+  "houseD": 5.2,
+  "ceilH": 5.6
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 2.0,
+   "tint": "#e8b878",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ab3a60",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ab3a60",
+   "seat": true
+  },
+  "추가_옆방_하수_옛조정실": {
+   "set": "wood_plywood",
+   "tile": 2.0,
+   "tint": "#e8b878",
+   "seat": false
+  },
+  "추가_옆방_상수_계단": {
+   "set": "wood_plywood",
+   "tile": 2.0,
+   "tint": "#e8b878",
+   "seat": false
+  },
+  "추가_막_뒤막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_창가림_하수": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_창가림_상수": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_다리막_하수_1": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_다리막_상수_1": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_다리막_하수_2": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_다리막_상수_2": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_다리막_하수_3": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_다리막_상수_3": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_다리막_하수_4": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "추가_막_다리막_상수_4": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 48,
+ "fit_depth": 7.05,
+ "grid_h": 5.0,
+ "hang_h": 5.0,
+ "assumed_keys": [],
+ "assumption_count": 13,
+ "sources": [
+  "https://www.assemblyfestival.com/venues/sub-venue-db1/technical-specs",
+  "https://www.dancebase.co.uk/hire-our-spaces/"
+ ],
+ "build_log": [
+  "좌석 생성 72석 (spec seats_total=72)",
+  "라인셋 0개 (배튼 높이 [가정] 8.2m)",
+  "조명기 44대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 48"
+ ],
+ "rig": [
+  {
+   "name": "그리드 봉 1 (뒷빛 105~108)",
+   "kind": "light",
+   "z": -6.443,
+   "y": 5.0,
+   "x0": -4.6,
+   "x1": 4.6,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 봉 2 (빈 자리)",
+   "kind": "light",
+   "z": -5.031,
+   "y": 5.0,
+   "x0": -7.6,
+   "x1": 7.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 봉 3 (뒷빛 101~104)",
+   "kind": "light",
+   "z": -3.549,
+   "y": 5.0,
+   "x0": -4.6,
+   "x1": 4.6,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 봉 4 (빈 자리)",
+   "kind": "light",
+   "z": -2.428,
+   "y": 5.0,
+   "x0": -7.6,
+   "x1": 7.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "그리드 봉 5 (무대 앞끝, 빈 자리)",
+   "kind": "light",
+   "z": 0.187,
+   "y": 5.0,
+   "x0": -7.6,
+   "x1": 7.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 위 봉 (앞빛 1~4)",
+   "kind": "light",
+   "z": 2.019,
+   "y": 5.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": 4,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 옆 봉 끝 1번 칸",
+   "kind": "light",
+   "z": -0.385,
+   "y": 5.0,
+   "x0": -6.15,
+   "x1": -5.75,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 옆 봉 끝 1번 칸",
+   "kind": "light",
+   "z": -0.385,
+   "y": 5.0,
+   "x0": 5.75,
+   "x1": 6.15,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 옆 봉 끝 2번 칸",
+   "kind": "light",
+   "z": -2.183,
+   "y": 5.0,
+   "x0": -6.15,
+   "x1": -5.75,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 옆 봉 끝 2번 칸",
+   "kind": "light",
+   "z": -2.183,
+   "y": 5.0,
+   "x0": 5.75,
+   "x1": 6.15,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 옆 봉 끝 3번 칸",
+   "kind": "light",
+   "z": -3.992,
+   "y": 5.0,
+   "x0": -6.15,
+   "x1": -5.75,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 옆 봉 끝 3번 칸",
+   "kind": "light",
+   "z": -3.992,
+   "y": 5.0,
+   "x0": 5.75,
+   "x1": 6.15,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하수 옆 봉 끝 4번 칸",
+   "kind": "light",
+   "z": -5.79,
+   "y": 5.0,
+   "x0": -6.15,
+   "x1": -5.75,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "상수 옆 봉 끝 4번 칸",
+   "kind": "light",
+   "z": -5.79,
+   "y": 5.0,
+   "x0": 5.75,
+   "x1": 6.15,
+   "assumed": true,
+   "count": 1,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "옆빛 세움대 1번 칸 (좌우)",
+   "kind": "boom",
+   "z": -0.467,
+   "y": 1.5,
+   "x0": -5.07,
+   "x1": 5.07,
+   "assumed": true,
+   "count": 6,
+   "y_range": [
+    0.3,
+    1.5
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "옆빛 세움대 2번 칸 (좌우)",
+   "kind": "boom",
+   "z": -2.323,
+   "y": 1.5,
+   "x0": -5.07,
+   "x1": 5.07,
+   "assumed": true,
+   "count": 6,
+   "y_range": [
+    0.3,
+    1.5
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "옆빛 세움대 3번 칸 (좌우)",
+   "kind": "boom",
+   "z": -4.039,
+   "y": 1.5,
+   "x0": -5.07,
+   "x1": 5.07,
+   "assumed": true,
+   "count": 6,
+   "y_range": [
+    0.3,
+    1.5
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "옆빛 세움대 4번 칸 (좌우)",
+   "kind": "boom",
+   "z": -5.836,
+   "y": 1.5,
+   "x0": -5.07,
+   "x1": 5.07,
+   "assumed": true,
+   "count": 6,
+   "y_range": [
+    0.3,
+    1.5
+   ],
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -7.05,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.21,
+   "src": "[판독] 공연 구역 끝 4.5 ~ 하수 창 가림막 7.71. 옆빛 세움대가 안에 서 있다",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.24,
+   "src": "[판독] 공연 구역 끝 4.5 ~ 상수 창 가림막 7.74. 옆빛 세움대가 안에 서 있다",
+   "assumed": false
+  },
+  "legs": {
+   "w": 1.9,
+   "h": 5.0,
+   "pairs": 4,
+   "src": "[판독] refs/Assembly_DB1_Plans_Package.pdf p1 (2c, rev 61, 1:50, 2026-05-20) 폭 1.9m·4조. 높이 5.0 [가정]",
+   "assumed": false
+  },
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "뒤막 1, 다리막 4조(검정) 기본 설치 — 도면"
+ },
+ "lights": [
+  {
+   "t": "ETC S4 Lustr+ 25/50 Zoom (LED)",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "Robe LEDBeam 150 빔 무빙 워시",
+   "c": 8,
+   "k": "mvb"
+  },
+  {
+   "t": "ETC S4 Jr 25/50 Zoom 575W",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ETC S4 Fresnel 750W",
+   "c": 8,
+   "k": "fresnel"
+  },
+  {
+   "t": "500W 작업등·객석등 (Coda)",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "MVS 또는 Unique 2 헤이저 (haze)",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}

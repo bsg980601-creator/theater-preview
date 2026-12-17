@@ -1,0 +1,267 @@
+{
+ "id": "sac_jayu",
+ "name": "예술의전당 자유소극장 (Seoul Arts Center Jayu Theater)",
+ "glb": "venues/sac_jayu/sac_jayu.glb",
+ "kind": "blackbox",
+ "seats_spec": 241,
+ "seats_built": 237,
+ "fixtures_built": 0,
+ "info": "예술의전당 자유소극장 (Seoul Arts Center Jayu Theater) — 조사(spec.json) 기반 자동 생성. 좌석 237석. ⚠️ 실측 아님. ⚠️ 2·3층 갤러리 좌석 x·z와 조명 브릿지 높이는 도식(좌석도·회로도 축척 없음)에서 추정 ±0.5m. 방 폭·깊이는 1/100 평면도 실측 ±0.2m",
+ "light_note": "조명: 보유 203대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.9,
+ "screen": [
+  0,
+  1.6,
+  -6.08
+ ],
+ "dims": {
+  "name": "예술의전당 자유소극장 (Seoul Arts Center Jayu Theater)",
+  "stageW": 10.7,
+  "stageD": 12.16,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 10.7,
+  "proH": 9.5,
+  "houseW": 15.0,
+  "houseD": 12.0,
+  "ceilH": 9.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 203,
+ "fit_depth": null,
+ "grid_h": 9.5,
+ "hang_h": 9.1,
+ "assumed_keys": [],
+ "assumption_count": 28,
+ "sources": [],
+ "build_log": [
+  "좌석 생성 237석 (spec seats_total=241)",
+  "라인셋 6개 (배튼 높이 [가정] 8.2m)",
+  "조명 위치 좌표 없음, 건너뜀: 2층 갤러리 측면 하수/상수 (회로 189~208 / 161~180)",
+  "조명 위치 좌표 없음, 건너뜀: 3층 갤러리 측면 하수/상수",
+  "조명 위치 좌표 없음, 건너뜀: 1층 바닥 회로(무대 둘레 213~264)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 203"
+ ],
+ "rig": [
+  {
+   "name": "이동용 조명 브릿지 1 (Movable Bridge.1)",
+   "kind": "light",
+   "z": -3.78,
+   "y": 7.5,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "이동용 조명 브릿지 2 (Movable Bridge.2)",
+   "kind": "light",
+   "z": 2.03,
+   "y": 7.5,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2층 갤러리 난간(후면)",
+   "kind": "light",
+   "z": 9.6,
+   "y": 3.4,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3층 갤러리 난간(후면)",
+   "kind": "light",
+   "z": 10.7,
+   "y": 6.0,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SPH 1열 (4포인트, 150kg/pt)",
+   "kind": "fly",
+   "z": -8.682,
+   "y": 10.7,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "SPH 2열 (4포인트, 150kg/pt)",
+   "kind": "fly",
+   "z": -8.061,
+   "y": 10.7,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "SPH 3열 (4포인트, 150kg/pt)",
+   "kind": "fly",
+   "z": -7.44,
+   "y": 10.7,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "SPH 4열 (4포인트, 150kg/pt)",
+   "kind": "fly",
+   "z": -6.819,
+   "y": 10.7,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  },
+  {
+   "name": "SPH 5열 (4포인트, 150kg/pt)",
+   "kind": "fly",
+   "z": -6.198,
+   "y": 10.7,
+   "x0": -5.35,
+   "x1": 5.35,
+   "assumed": true,
+   "count": null,
+   "load": 150
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -9.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": "전장막 Velvet 검정 10×8m 1 / 다리막 Wool Serge 검정 1.8×2.07 4, 1.7×2.07 10, 1.25×2.07 4, 0.87×2.07 3, 0.85×2.07 3, 0.9×2.07 1 (jayu_stage_equipment_2026.pdf, 2025.12.02)"
+ },
+ "lights": [
+  {
+   "t": "ADB DS 101 Zoom Profile 1.2kW 18-38°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 19°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 26°",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 36°",
+   "c": 24,
+   "k": "ers"
+  },
+  {
+   "t": "ETC Source Four 750W 50°",
+   "c": 21,
+   "k": "ers"
+  },
+  {
+   "t": "ADB C101 PC 1kW",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "ADB F101 Fresnel 1kW",
+   "c": 50,
+   "k": "fresnel"
+  },
+  {
+   "t": "Kupo PAR64 1kW",
+   "c": 60,
+   "k": "par"
+  },
+  {
+   "t": "Martin ZR MK II 33 포그",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Antari HZ-500 헤이즈",
+   "c": 1,
+   "k": "haze"
+  }
+ ]
+}
